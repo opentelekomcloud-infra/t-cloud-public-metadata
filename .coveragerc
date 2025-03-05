@@ -1,0 +1,6 @@
+[run]
+branch = True
+source = otc-metadata
+
+[report]
+ignore_errors = True

@@ -1,0 +1,7 @@
+GitPython
+ruamel.yaml
+requests
+jinja2
+dirsync
+cookiecutter
+opensearch-py

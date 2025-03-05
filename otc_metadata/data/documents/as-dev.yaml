@@ -1,0 +1,10 @@
+---
+hc_location: devg/as
+html_location: docs/as/dev
+link: /auto-scaling/dev-guide/
+pdf_enabled: true
+pdf_environment: internal
+rst_location: dev_guide/source
+service_type: as
+title: Developer Guide
+type: dev

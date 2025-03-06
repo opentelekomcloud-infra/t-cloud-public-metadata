@@ -1,0 +1,10 @@
+---
+environment: hidden
+is_global: true
+service_category: other
+service_title: Glossary
+service_type: gloss
+service_uri: glossary
+teams:
+- name: docs-eco-rw
+  permission: write

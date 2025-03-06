@@ -1,6 +1,6 @@
 ---
 environment: public
-repositories:
+is_global: false
 service_category: compute
 service_title: Auto Scaling
 service_type: as

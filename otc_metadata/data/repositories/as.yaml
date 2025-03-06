@@ -1,23 +1,22 @@
 ---
 service_type: as
-- environment: public
-  repo: opentelekomcloud-docs/auto-scaling
-  type: github
-  cloud_environments:
-    - eu_de
-- environment: internal
-  repo: docs/auto-scaling
-  type: gitea
-    - eu_de
-- environment: public
-  repo: opentelekomcloud-docs-swiss/auto-scaling
-  type: github
-  cloud_environments:
-    - swiss
-- environment: internal
-  repo: docs-swiss/auto-scaling
-  type: gitea
-  cloud_environments:
-    - swiss
-
-
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/auto-scaling
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/auto-scaling
+    type: gitea
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/auto-scaling
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/auto-scaling
+    type: gitea
+    cloud_environments:
+      - swiss

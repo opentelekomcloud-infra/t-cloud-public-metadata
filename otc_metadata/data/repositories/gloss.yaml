@@ -1,0 +1,13 @@
+---
+service_type: gloss
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/glossary
+    type: github
+    cloud_environments:
+      - 
+  - environment: internal
+    repo: docs/glossary
+    type: gitea
+    cloud_environments:
+      - 

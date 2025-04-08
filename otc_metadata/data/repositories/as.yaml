@@ -9,6 +9,7 @@ repositories:
   - environment: internal
     repo: docs/auto-scaling
     type: gitea
+    cloud_environments:
       - eu_de
   - environment: public
     repo: opentelekomcloud-docs-swiss/auto-scaling

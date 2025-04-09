@@ -30,12 +30,16 @@ def read_data(filename):
         data.setdefault("documents", list())
         data.setdefault("services", list())
         data.setdefault("service_categories", list())
+        data.setdefault("repositories", list())
         for item in pathlib.Path(DATA_DIR, "documents").glob("*.yaml"):
             with open(item, "r") as fp:
                 data["documents"].append(yaml.safe_load(fp))
         for item in pathlib.Path(DATA_DIR, "services").glob("*.yaml"):
             with open(item, "r") as fp:
                 data["services"].append(yaml.safe_load(fp))
+        for item in pathlib.Path(DATA_DIR, "repositories").glob("*.yaml"):
+            with open(item, "r") as fp:
+                data["repositories"].append(yaml.safe_load(fp))
         for item in pathlib.Path(DATA_DIR, "service_categories").glob(
             "*.yaml"
         ):

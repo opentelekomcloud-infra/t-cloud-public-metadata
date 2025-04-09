@@ -1,0 +1,13 @@
+---
+service_type: aom2
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/application-operations-management-2
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/application-operations-management-2
+    type: gitea
+    cloud_environments:
+      - eu_de

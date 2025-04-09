@@ -6,8 +6,8 @@ service_title: Auto Scaling
 service_type: as
 service_uri: auto-scaling
 cloud_environments:
-- name: eu_de
-- name: swiss
+  - name: eu_de
+  - name: swiss
 teams:
-- name: docs-compute-rw
-  permission: write
+  - name: docs-compute-rw
+    permission: write

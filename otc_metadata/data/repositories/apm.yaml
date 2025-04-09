@@ -1,0 +1,13 @@
+---
+service_type: apm
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/application-performance-management
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/application-performance-management
+    type: gitea
+    cloud_environments:
+      - eu_de

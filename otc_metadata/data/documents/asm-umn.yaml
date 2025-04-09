@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/asm
+html_location: docs/asm/umn
+link: /application-service-mesh/umn/
+rst_location: umn/source
+service_type: asm
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

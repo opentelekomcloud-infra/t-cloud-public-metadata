@@ -1,0 +1,12 @@
+---
+environment: public
+is_global: false
+service_category: container
+service_title: Application Service Mesh
+service_type: asm
+service_uri: application-service-mesh
+cloud_environments:
+  - name: eu_de
+teams:
+  - name: docs-container-rw
+    permission: write

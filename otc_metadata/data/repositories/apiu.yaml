@@ -1,0 +1,13 @@
+---
+service_type: apiu
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/api-usage
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/api-usage
+    type: gitea
+    cloud_environments:
+      - eu_de

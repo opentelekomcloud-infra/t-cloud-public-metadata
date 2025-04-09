@@ -1,0 +1,13 @@
+---
+environment: public
+is_global: false
+service_category: application
+service_title: Application Operations Management
+service_type: aom
+service_uri: application-operations-management
+cloud_environments:
+  - name: eu_de
+  - name: swiss
+teams:
+  - name: docs-paas-rw
+    permission: write

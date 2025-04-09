@@ -1,0 +1,13 @@
+---
+hc_location: api/apm
+html_location: docs/apm/api-ref
+link: /application-performance-management/api-ref/
+rst_location: api-ref/source
+service_type: apm
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

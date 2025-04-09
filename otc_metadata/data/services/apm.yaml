@@ -1,0 +1,12 @@
+---
+environment: public
+is_global: false
+service_category: application
+service_title: Application Performance Management
+service_type: apm
+service_uri: application-performance-management
+cloud_environments:
+  - name: eu_de
+teams:
+  - name: docs-paas-rw
+    permission: write

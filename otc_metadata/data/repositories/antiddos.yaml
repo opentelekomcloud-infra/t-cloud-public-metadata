@@ -1,0 +1,13 @@
+---
+service_type: antiddos
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/anti-ddos
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/anti-ddos
+    type: gitea
+    cloud_environments:
+      - eu_de

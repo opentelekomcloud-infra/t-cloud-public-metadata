@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/aom2
+html_location: docs/aom2/umn
+link: /application-operations-management-2/umn/
+rst_location: umn/source
+service_type: aom2
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: internal
+    pdf_enabled: true

@@ -9,7 +9,9 @@ type: api-ref
 cloud_environments:
   - name: eu_de
     visibility: public
-    pdf_visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true
   - name: swiss
-    visibility: internal
-    pdf_visibility: hidden
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

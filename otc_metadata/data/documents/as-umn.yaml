@@ -2,9 +2,16 @@
 hc_location: usermanual/as
 html_location: docs/as/umn
 link: /auto-scaling/umn/
-pdf_enabled: true
-pdf_environment: internal
 rst_location: umn/source
 service_type: as
 title: User Guide
 type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

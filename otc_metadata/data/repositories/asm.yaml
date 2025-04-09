@@ -1,0 +1,13 @@
+---
+service_type: asm
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/application-service-mesh
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/application-service-mesh
+    type: gitea
+    cloud_environments:
+      - eu_de

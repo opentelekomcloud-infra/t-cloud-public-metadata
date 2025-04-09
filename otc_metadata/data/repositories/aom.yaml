@@ -1,0 +1,23 @@
+---
+service_type: aom
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/application-operations-management
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/application-operations-management
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/application-operations-management
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/application-operations-management
+    type: gitea
+    cloud_environments:
+      - swiss

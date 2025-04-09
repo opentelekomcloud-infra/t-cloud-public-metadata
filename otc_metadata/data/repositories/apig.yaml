@@ -1,0 +1,13 @@
+---
+service_type: apig
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/api-gateway
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/api-gateway
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -1,0 +1,13 @@
+---
+hc_location: api/asm
+html_location: docs/asm/api-ref
+link: /application-service-mesh/api-ref/
+rst_location: api-ref/source
+service_type: asm
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

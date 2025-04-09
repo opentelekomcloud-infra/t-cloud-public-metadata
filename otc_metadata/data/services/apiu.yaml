@@ -1,0 +1,12 @@
+---
+environment: hidden
+is_global: false
+service_category: other
+service_title: API Usage
+service_type: apiu
+service_uri: api-usage
+cloud_environments:
+  - name: eu_de
+teams:
+  - name: eco
+    permission: write

@@ -1,0 +1,13 @@
+---
+hc_location: api/aom2
+html_location: docs/aom2/api-ref
+link: /application-operations-management-2/api-ref/
+rst_location: api-ref/source
+service_type: aom2
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: internal
+    pdf_enabled: true

@@ -174,10 +174,14 @@ def process_repositories(args, service):
                     context["html_options"] = dict(
                         logo_url="https://docs.sc.otc.t-systems.com",
                     )
+                    context["otcdocs_search_environment"] = "hc_swiss"
+                    context["otcdocs_search_index"] = "search_index_swiss"
                 elif (args.target_environment == "public"):
                     context["html_options"] = dict(
                         logo_url="https://docs.otc.t-systems.com",
                     )
+                    context["otcdocs_search_environment"] = "hc_de"
+                    context["otcdocs_search_index"] = "search_index_de"
                 elif (args.target_environment == "internal"
                     and args.cloud_environment == "swiss"):
                     context["html_options"] = dict(
@@ -185,12 +189,16 @@ def process_repositories(args, service):
                         site_name="Internal Documentation Portal",
                         logo_url="https://docs-swiss-int.otc-service.com",
                     )
+                    context["otcdocs_search_environment"] = "hc_swiss"
+                    context["otcdocs_search_index"] = "search_index_swiss"
                 elif args.target_environment == "internal":
                     context["html_options"] = dict(
                         disable_search=True,
                         site_name="Internal Documentation Portal",
                         logo_url="https://docs-int.otc-service.com",
                     )
+                    context["otcdocs_search_environment"] = "hc_de"
+                    context["otcdocs_search_index"] = "search_index_de"
                 context["doc_environment"] = args.target_environment
                 if doc['link']:
                     context["doc_link"] = doc['link']
@@ -295,8 +303,8 @@ def process_repositories(args, service):
                 if cloud_environment["name"] == args.cloud_environment:
                     if doc["type"] == "dev":
                         doc["type"] = "dev-guide"
+                    doc["pdf_enabled"] = cloud_environment["pdf_enabled"]
                     context["docs"].append(doc)
-                    context["pdf_enabled"] = cloud_environment["pdf_enabled"]
 
         context["target_environment"] = args.target_environment
         context["service_type"] = service['service_type']

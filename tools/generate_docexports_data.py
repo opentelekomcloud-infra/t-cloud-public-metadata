@@ -6,13 +6,25 @@ import sys
 from ruamel.yaml import YAML
 
 import otc_metadata.services
+import argparse
 
 
 def main():
+    parser = argparse.ArgumentParser(
+        description="Generate Metadata for doc-exports."
+    )
+    parser.add_argument(
+        "--cloud-environment",
+        required=True,
+        default="eu_de",
+        help="Cloud Environment. Default: eu_de",
+    )
+
+    args = parser.parse_args()
     data = otc_metadata.services.Services()
     data._sort_data()
 
-    docs = data.docs_html_by_category("internal")
+    docs = data.docs_html_by_category(environment="internal",cloud_environment=args.cloud_environment)
 
     # Filter out documents with "disable_import": True
     for category, services in docs['categories'].items():

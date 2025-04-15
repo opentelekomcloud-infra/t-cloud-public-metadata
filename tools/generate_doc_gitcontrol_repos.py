@@ -86,6 +86,8 @@ def process_services(args, services):
         repo_name = None
 
         for repo in service["repositories"]:
+            if repo["cloud_environments"][0] != args.cloud_environment:
+                continue
             logging.debug(f"Processing repository {repo}")
             if repo["environment"] != args.target_environment:
                 continue
@@ -175,11 +177,17 @@ def main():
         required=True,
         help="Working directory to use for repository checkout.",
     )
+    parser.add_argument(
+        "--cloud-environment",
+        required=True,
+        default="eu_de",
+        help="Cloud Environment. Default: eu_de",
+    )
 
     args = parser.parse_args()
     logging.basicConfig(level=logging.DEBUG)
 
-    process_services(args, data.all_services)
+    process_services(args, data.services_with_repos())
 
 
 if __name__ == "__main__":

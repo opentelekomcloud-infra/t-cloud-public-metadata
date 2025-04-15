@@ -103,6 +103,7 @@ def create_repo(repo, repo_dir, service):
     git_repo = Repo(repo_dir)
     git_repo.create_remote("origin", repo_url)
     git_repo.remotes.origin.fetch()
+    git_repo.git.branch("-m", "main")
     git_repo.git.push("--set-upstream", "origin", "main")
 
 
@@ -155,9 +156,7 @@ def main():
     else:
         services = data.services_with_repos()
 
-    print(services)
     for service in services:
-        print(service)
         process_repositories(args, service)
 
 

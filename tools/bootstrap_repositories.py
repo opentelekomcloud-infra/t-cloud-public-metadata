@@ -149,13 +149,15 @@ def main():
 
     args = parser.parse_args()
     logging.basicConfig(level=logging.DEBUG)
-    services = []
+
     if args.service_type:
         services = [data.get_service_with_repo_by_service_type(service_type=args.service_type)]
     else:
         services = data.services_with_repos()
 
+    print(services)
     for service in services:
+        print(service)
         process_repositories(args, service)
 
 

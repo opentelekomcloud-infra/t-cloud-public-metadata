@@ -350,9 +350,11 @@ class Services(object):
         res = dict()
         res = {}
         services = self.all_services
+        print(services)
         for service in services:
             if service["service_type"] == service_type:
                 res = service
+                print(res)
                 for repositories in self.all_repositories:
                     if repositories["service_type"] == service["service_type"]:
                         res["repositories"] = repositories["repositories"]

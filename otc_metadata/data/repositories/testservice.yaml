@@ -1,0 +1,13 @@
+---
+service_type: testservice
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/testservice
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/testservice
+    type: gitea
+    cloud_environments:
+      - eu_de

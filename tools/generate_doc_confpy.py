@@ -461,10 +461,11 @@ def main():
             + " without updating service-based-view"
         )
         exit(1)
+
     if args.service_type:
-        services = [data.service_dict.get(args.service_type)]
+        services = [data.get_service_with_repo_by_service_type(service_type=args.service_type)]
     else:
-        services = data.all_services
+        services = data.services_with_repos()
 
     if args.token:
         api_session.headers.update({"Authorization": f"token {args.token}"})

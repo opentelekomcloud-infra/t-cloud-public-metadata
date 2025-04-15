@@ -3,7 +3,7 @@
     merge-mode: squash-merge
     default-branch: main
     templates:
-      - helpcenter-base-jobs
+      - {{ template }}
     vars:
       sphinx_pdf_files:
       {%- for doc in docs %}

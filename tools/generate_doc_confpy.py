@@ -345,6 +345,10 @@ def process_repositories(args, service):
                 if cloud_environment["name"] == args.cloud_environment:
                     if doc["type"] == "dev":
                         doc["type"] = "dev-guide"
+                    if cloud_environment["name"] == "swiss":
+                        context["template"] = "helpcenter-swiss-base-jobs"
+                    elif cloud_environment["name"] == "eu_de":
+                        context["template"] = "helpcenter-base-jobs"
                     context["docs"].append(doc)
         context["service_type"] = service['service_type']
 

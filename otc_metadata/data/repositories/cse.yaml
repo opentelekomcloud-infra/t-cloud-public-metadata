@@ -1,0 +1,13 @@
+---
+service_type: cse
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-service-engine
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/cloud-service-engine
+    type: gitea
+    cloud_environments:
+      - eu_de

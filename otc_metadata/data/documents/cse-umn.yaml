@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/cse
+html_location: docs/cse/umn
+link: /cloud-service-engine/umn/
+rst_location: umn/source
+service_type: cse
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

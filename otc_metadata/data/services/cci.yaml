@@ -1,0 +1,11 @@
+---
+environment: public
+service_category: container
+service_title: Cloud Container Instance
+service_type: cci
+service_uri: cloud-container-instance
+teams:
+  - name: docs-container-rw
+    permission: write
+cloud_environments:
+  - name: eu_de

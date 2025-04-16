@@ -1,0 +1,11 @@
+---
+environment: internal
+service_category: network
+service_title: Cloud Connect
+service_type: ccn
+service_uri: cloud-connect
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de

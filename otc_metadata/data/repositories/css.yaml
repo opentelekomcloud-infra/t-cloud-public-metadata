@@ -1,0 +1,13 @@
+---
+service_type: css
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-search-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/cloud-search-service
+    type: gitea
+    cloud_environments:
+      - eu_de

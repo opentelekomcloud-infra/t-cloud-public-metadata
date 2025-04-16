@@ -1,0 +1,23 @@
+---
+service_type: cbr
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-backup-recovery
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/cloud-backup-recovery
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/cloud-backup-recovery
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/cloud-backup-recovery
+    type: gitea
+    cloud_environments:
+      - swiss

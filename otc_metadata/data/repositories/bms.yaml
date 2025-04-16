@@ -1,0 +1,13 @@
+---
+service_type: bms
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/bare-metal-server
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/bare-metal-server
+    type: gitea
+    cloud_environments:
+      - eu_de

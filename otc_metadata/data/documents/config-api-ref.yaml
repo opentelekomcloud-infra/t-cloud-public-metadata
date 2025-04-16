@@ -1,0 +1,13 @@
+---
+hc_location: api/rms
+html_location: docs/config/api-ref
+link: /config/api-ref/
+rst_location: api-ref/source
+service_type: config
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

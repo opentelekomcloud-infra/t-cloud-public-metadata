@@ -1,0 +1,12 @@
+---
+environment: public
+service_category: md
+service_title: Cloud Eye
+service_type: ces
+service_uri: cloud-eye
+teams:
+  - name: docs-cms-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+  - name: swiss

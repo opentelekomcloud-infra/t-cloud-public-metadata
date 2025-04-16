@@ -1,0 +1,11 @@
+---
+environment: public
+service_category: md
+service_title: Cloud Create 
+service_type: cc
+service_uri: cloud-create
+teams:
+  - name: topology-designer-rw
+    permission: write
+cloud_environments:
+  - name: eu_de

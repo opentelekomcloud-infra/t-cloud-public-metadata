@@ -1,0 +1,23 @@
+---
+service_type: cce
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-container-engine
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/cloud-container-engine
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/cloud-container-engine
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/cloud-container-engine
+    type: gitea
+    cloud_environments:
+      - swiss

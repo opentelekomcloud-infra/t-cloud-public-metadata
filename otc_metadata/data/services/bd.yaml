@@ -1,0 +1,11 @@
+---
+environment: internal
+service_category: other
+service_title: Business Dashboard
+service_type: bd
+service_uri: business-dashboard
+teams:
+  - name: docs-dashboard-rw
+    permission: write
+cloud_environments:
+  - name: eu_de

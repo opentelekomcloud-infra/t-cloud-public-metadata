@@ -1,0 +1,13 @@
+---
+service_type: config
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/config
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/config
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -1,0 +1,23 @@
+---
+service_type: ces
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-eye
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/cloud-eye
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/cloud-eye
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/cloud-eye
+    type: gitea
+    cloud_environments:
+      - swiss

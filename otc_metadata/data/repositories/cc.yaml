@@ -1,0 +1,8 @@
+---
+service_type: cc
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-create
+    type: github
+    cloud_environments:
+      - eu_de

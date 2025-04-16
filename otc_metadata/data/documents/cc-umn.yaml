@@ -1,0 +1,12 @@
+---
+html_location: docs/cc/umn
+link: /cloud-create/umn/
+rst_location: umn/source
+service_type: cc
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

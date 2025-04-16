@@ -1,0 +1,17 @@
+---
+hc_location: api2/cce
+html_location: docs/cce/api-ref
+link: /cloud-container-engine/api-ref/
+rst_location: api-ref/source
+service_type: cce
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

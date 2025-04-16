@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/css
+html_location: docs/css/umn
+link: /cloud-search-service/umn/
+rst_location: umn/source
+service_type: css
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

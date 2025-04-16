@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/cce
+html_location: docs/cce/best-practice
+link: /cloud-container-engine/best-practice/
+rst_location: doc/best-practice/source
+service_type: cce
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: false

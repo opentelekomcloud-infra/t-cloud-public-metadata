@@ -1,0 +1,13 @@
+---
+hc_location: api/cci
+html_location: docs/cci/api-ref
+link: /cloud-container-instance/api-ref/
+rst_location: api-ref/source
+service_type: cci
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

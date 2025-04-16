@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/rms
+html_location: docs/config/umn
+link: /config/umn/
+rst_location: umn/source
+service_type: config
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

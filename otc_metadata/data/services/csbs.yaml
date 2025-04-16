@@ -1,0 +1,11 @@
+---
+environment: public
+service_category: storage
+service_title: Cloud Server Backup Service
+service_type: csbs
+service_uri: cloud-server-backup-service
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de

@@ -1,0 +1,12 @@
+---
+environment: public
+service_category: storage
+service_title: Cloud Backup and Recovery
+service_type: cbr
+service_uri: cloud-backup-recovery
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+  - name: swiss

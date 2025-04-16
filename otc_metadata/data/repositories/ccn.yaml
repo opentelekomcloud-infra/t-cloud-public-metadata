@@ -1,0 +1,13 @@
+---
+service_type: ccn
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/cloud-connect
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/cloud-connect
+    type: gitea
+    cloud_environments:
+      - eu_de

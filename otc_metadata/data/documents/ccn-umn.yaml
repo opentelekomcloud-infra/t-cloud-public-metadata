@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/cc
+html_location: docs/ccn/umn
+link: /cloud-connect/umn/
+rst_location: umn/source
+service_type: ccn
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

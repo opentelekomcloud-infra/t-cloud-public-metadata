@@ -60,6 +60,12 @@ def parse_args():
         required=True,
         help='Password for the connection.'
     )
+    parser.add_argument(
+        "--cloud-environment",
+        required=True,
+        default="eu_de",
+        help="Cloud Environment. Default: eu_de",
+    )
 
     args = parser.parse_args()
     return args
@@ -74,6 +80,7 @@ def main():
 
     logging.debug("Obtaining data from otc_metadata")
     data = getData(
+        cloud_environment=args.cloud_environment,
         environment=args.target_environment,
         all_doc_types=args.all_doc_types
     )
@@ -99,8 +106,9 @@ def filter_docs(metadata):
     return metadata
 
 
-def getData(environment, all_doc_types):
+def getData(cloud_environment, environment, all_doc_types):
     metadatadata = metadata.service_types_with_doc_types(
+        cloud_environment=cloud_environment,
         environment=environment
     )
     final_data = metadatadata

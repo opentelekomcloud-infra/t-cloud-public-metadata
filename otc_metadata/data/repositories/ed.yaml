@@ -1,0 +1,8 @@
+---
+service_type: ed
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/enterprise-dashboard
+    type: github
+    cloud_environments:
+      - eu_de

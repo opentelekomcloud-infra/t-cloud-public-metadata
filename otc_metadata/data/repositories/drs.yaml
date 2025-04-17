@@ -1,0 +1,13 @@
+---
+service_type: drs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/data-replication-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/data-replication-service
+    type: gitea
+    cloud_environments:
+      - eu_de

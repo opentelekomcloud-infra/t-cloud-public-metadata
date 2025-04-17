@@ -1,0 +1,23 @@
+---
+service_type: eip
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/elastic-ip
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/elastic-ip
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/elastic-ip
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/elastic-ip
+    type: gitea
+    cloud_environments:
+      - swiss

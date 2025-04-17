@@ -1,0 +1,13 @@
+---
+service_type: elb
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/elastic-load-balancing
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/elastic-load-balancing
+    type: gitea
+    cloud_environments:
+      - eu_de

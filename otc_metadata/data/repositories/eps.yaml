@@ -1,0 +1,13 @@
+---
+service_type: eps
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/enterprise-project-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/enterprise-project-service
+    type: gitea
+    cloud_environments:
+      - eu_de

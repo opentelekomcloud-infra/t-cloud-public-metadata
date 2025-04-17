@@ -1,0 +1,13 @@
+---
+service_type: das
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/data-admin-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/data-admin-service
+    type: gitea
+    cloud_environments:
+      - eu_de

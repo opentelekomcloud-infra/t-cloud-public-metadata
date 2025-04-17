@@ -1,0 +1,23 @@
+---
+service_type: dc
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/direct-connect
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/direct-connect
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/direct-connect
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/direct-connect
+    type: gitea
+    cloud_environments:
+      - swiss

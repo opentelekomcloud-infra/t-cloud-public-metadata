@@ -1,0 +1,13 @@
+---
+service_type: dli
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/data-lake-insight
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/data-lake-insight
+    type: gitea
+    cloud_environments:
+      - eu_de

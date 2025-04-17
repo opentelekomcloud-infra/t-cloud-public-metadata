@@ -1,0 +1,23 @@
+---
+service_type: deh
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/dedicated-host
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/dedicated-host
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/dedicated-host
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/dedicated-host
+    type: gitea
+    cloud_environments:
+      - swiss

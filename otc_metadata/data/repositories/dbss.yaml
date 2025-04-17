@@ -1,0 +1,13 @@
+---
+service_type: dbss
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/database-security-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/database-security-service
+    type: gitea
+    cloud_environments:
+      - eu_de

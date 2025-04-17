@@ -1,0 +1,13 @@
+---
+service_type: dds
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/document-database-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/document-database-service
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -1,0 +1,13 @@
+---
+service_type: er
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/enterprise-router
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/enterprise-router
+    type: gitea
+    cloud_environments:
+      - eu_de

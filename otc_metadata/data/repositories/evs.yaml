@@ -1,0 +1,23 @@
+---
+service_type: evs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/elastic-volume-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/elastic-volume-service
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/elastic-volume-service
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/elastic-volume-service
+    type: gitea
+    cloud_environments:
+      - swiss

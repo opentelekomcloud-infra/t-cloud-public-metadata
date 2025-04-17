@@ -1,0 +1,13 @@
+---
+service_type: dataarts_stuido
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/data-arts-studio
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/data-arts-studio
+    type: gitea
+    cloud_environments:
+      - eu_de

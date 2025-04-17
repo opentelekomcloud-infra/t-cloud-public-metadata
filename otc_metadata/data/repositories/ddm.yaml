@@ -1,0 +1,13 @@
+---
+service_type: ddm
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/distributed-database-middleware
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/distributed-database-middleware
+    type: gitea
+    cloud_environments:
+      - eu_de

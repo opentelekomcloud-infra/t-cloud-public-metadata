@@ -1,0 +1,13 @@
+---
+service_type: dcs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/distributed-cache-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/distributed-cache-service
+    type: gitea
+    cloud_environments:
+      - eu_de

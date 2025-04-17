@@ -1,0 +1,13 @@
+---
+service_type: dms
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/distributed-message-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/distributed-message-service
+    type: gitea
+    cloud_environments:
+      - eu_de

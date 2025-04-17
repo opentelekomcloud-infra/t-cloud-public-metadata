@@ -1,5 +1,4 @@
 ---
-environment: public
 service_category: storage
 service_title: Cloud Server Backup Service
 service_type: csbs
@@ -9,3 +8,5 @@ teams:
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: public
+is_global: false

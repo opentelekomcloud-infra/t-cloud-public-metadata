@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/dc
+html_location: docs/dc/umn
+link: /direct-connect/umn/
+rst_location: umn/source
+service_type: dc
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

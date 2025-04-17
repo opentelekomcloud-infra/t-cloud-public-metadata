@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/dds
+html_location: docs/dds/best-practice
+link: /document-database-service/best-practice/
+rst_location: doc/best-practice/source
+service_type: dds
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

@@ -1,0 +1,13 @@
+---
+hc_location: api/dcs
+html_location: docs/dcs/api-ref
+link: /distributed-cache-service/api-ref/
+rst_location: api-ref/source
+service_type: dcs
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

@@ -1,5 +1,4 @@
 ---
-environment: internal
 service_category: application
 service_title: Cloud Service Engine
 service_type: cse
@@ -9,3 +8,5 @@ teams:
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: public
+is_global: false

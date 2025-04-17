@@ -1,0 +1,13 @@
+---
+hc_location: devg/evs
+html_location: docs/evs/dev
+link: /elastic-volume-service/dev-guide/
+rst_location: dev_guide/source
+service_type: evs
+title: Developer Guide
+type: dev
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

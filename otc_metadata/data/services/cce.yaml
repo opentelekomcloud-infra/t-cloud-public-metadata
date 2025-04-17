@@ -1,5 +1,4 @@
 ---
-environment: public
 service_category: container
 service_title: Cloud Container Engine
 service_type: cce
@@ -9,4 +8,7 @@ teams:
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: public
   - name: swiss
+    visibility: public
+is_global: false

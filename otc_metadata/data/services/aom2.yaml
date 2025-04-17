@@ -1,5 +1,4 @@
 ---
-environment: internal
 is_global: false
 service_category: application
 service_title: Application Operations Management 2.0
@@ -7,6 +6,7 @@ service_type: aom2
 service_uri: application-operations-management-2
 cloud_environments:
   - name: eu_de
+    visibility: internal
 teams:
   - name: docs-paas-rw
     permission: write

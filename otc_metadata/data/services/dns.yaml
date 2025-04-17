@@ -1,0 +1,14 @@
+---
+service_category: network
+service_title: Domain Name Service
+service_type: dns
+service_uri: domain-name-service
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public
+is_global: false

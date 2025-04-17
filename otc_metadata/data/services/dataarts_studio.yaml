@@ -1,0 +1,12 @@
+---
+service_category: big_data
+service_title: DataArts Studio
+service_type: dataarts_studio
+service_uri: data-arts-studio
+teams:
+  - name: docs-bigdata-ai-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

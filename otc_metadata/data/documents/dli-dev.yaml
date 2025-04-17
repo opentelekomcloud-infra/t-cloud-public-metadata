@@ -1,0 +1,13 @@
+---
+hc_location: devg/dli
+html_location: docs/dli/dev
+link: /data-lake-insight/dev-guide/
+rst_location: dev_guide/source
+service_type: dli
+title: Developer Guide
+type: dev
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

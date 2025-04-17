@@ -1,0 +1,14 @@
+---
+service_category: network
+service_title: Elastic Load Balancing
+service_type: elb
+service_uri: elastic-load-balancing
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public
+is_global: false

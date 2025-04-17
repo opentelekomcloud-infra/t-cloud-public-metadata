@@ -1,0 +1,13 @@
+---
+hc_location: devg/dws
+html_location: docs/dws/dev
+link: /data-warehouse-service/dev-guide/
+rst_location: dev_guide/source
+service_type: dws
+title: Developer Guide
+type: dev
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

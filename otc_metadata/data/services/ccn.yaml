@@ -1,5 +1,4 @@
 ---
-environment: internal
 service_category: network
 service_title: Cloud Connect
 service_type: ccn
@@ -9,3 +8,5 @@ teams:
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: internal
+is_global: false

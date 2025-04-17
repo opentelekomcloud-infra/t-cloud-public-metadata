@@ -1,0 +1,13 @@
+---
+hc_location: api/dli
+html_location: docs/dli/api-ref
+link: /data-lake-insight/api-ref/
+rst_location: api-ref/source
+service_type: dli
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

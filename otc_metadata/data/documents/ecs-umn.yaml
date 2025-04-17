@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/ecs
+html_location: docs/ecs/umn
+link: /elastic-cloud-server/umn/
+rst_location: umn/source
+service_type: ecs
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

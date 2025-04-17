@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/dc
+html_location: docs/dc/best-practice
+link: /direct-connect/best-practice/
+rst_location: doc/best-practice/source
+service_type: dc
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

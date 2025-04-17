@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/dws
+html_location: docs/dws/umn
+link: /data-warehouse-service/umn/
+rst_location: umn/source
+service_type: dws
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

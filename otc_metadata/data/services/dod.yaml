@@ -1,0 +1,12 @@
+---
+service_category: other
+service_title: Documentation about documentation
+service_type: dod
+service_uri: docs-on-docs
+teams:
+  - name: docs-eco-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: hidden
+is_global: false

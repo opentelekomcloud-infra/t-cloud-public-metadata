@@ -1,11 +1,12 @@
 ---
-environment: internal
 service_category: other
 service_title: Business Dashboard
 service_type: bd
 service_uri: business-dashboard
+is_global: false
 teams:
   - name: docs-dashboard-rw
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: internal

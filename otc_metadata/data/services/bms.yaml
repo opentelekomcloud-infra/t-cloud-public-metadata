@@ -1,11 +1,12 @@
 ---
-environment: public
 service_category: compute
 service_title: Bare Metal Server
 service_type: bms
 service_uri: bare-metal-server
+is_global: false
 teams:
   - name: docs-compute-rw
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: public

@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/em
+html_location: docs/eps/umn
+link: /enterprise-project-service/umn/
+rst_location: umn/source
+service_type: eps
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

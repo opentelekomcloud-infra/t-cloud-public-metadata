@@ -1,0 +1,12 @@
+---
+service_category: big_data
+service_title: Data Ingestion Service
+service_type: dis
+service_uri: data-ingestion-service
+teams:
+  - name: docs-bigdata-ai-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

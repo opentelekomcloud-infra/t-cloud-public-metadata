@@ -1,0 +1,12 @@
+---
+service_category: other
+service_title: Enterprise Dashboard
+service_type: ed
+service_uri: enterprise-dashboard
+teams:
+  - name: docs-dashboard-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/dli
+html_location: docs/dli/umn
+link: /data-lake-insight/umn/
+rst_location: umn/source
+service_type: dli
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

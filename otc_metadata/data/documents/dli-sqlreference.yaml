@@ -1,0 +1,13 @@
+---
+hc_location: sqlreference/dli
+html_location: docs/dli/sqlreference
+link: /data-lake-insight/sqlreference/
+rst_location: doc/sqlreference/source
+service_type: dli
+title: Sql Syntax Reference
+type: sqlreference
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

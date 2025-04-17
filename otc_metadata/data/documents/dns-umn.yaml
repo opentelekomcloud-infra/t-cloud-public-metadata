@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/dns
+html_location: docs/dns/umn
+link: /domain-name-service/umn/
+rst_location: umn/source
+service_type: dns
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

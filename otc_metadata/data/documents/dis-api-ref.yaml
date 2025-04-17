@@ -1,0 +1,13 @@
+---
+hc_location: api/dis
+html_location: docs/dis/api-ref
+link: /data-ingestion-service/api-ref/
+rst_location: api-ref/source
+service_type: dis
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

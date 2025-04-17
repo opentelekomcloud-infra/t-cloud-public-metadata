@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/deh
+html_location: docs/deh/umn
+link: /dedicated-host/umn/
+rst_location: umn/source
+service_type: deh
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

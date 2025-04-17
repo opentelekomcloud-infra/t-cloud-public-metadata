@@ -1,0 +1,12 @@
+---
+service_category: database
+service_title: Distributed Database Middleware
+service_type: ddm
+service_uri: distributed-database-middleware
+teams:
+  - name: docs-database-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

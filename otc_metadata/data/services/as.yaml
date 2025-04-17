@@ -1,5 +1,4 @@
 ---
-environment: public
 is_global: false
 service_category: compute
 service_title: Auto Scaling
@@ -7,7 +6,9 @@ service_type: as
 service_uri: auto-scaling
 cloud_environments:
   - name: eu_de
+    visibility: public
   - name: swiss
+    visibility: public
 teams:
   - name: docs-compute-rw
     permission: write

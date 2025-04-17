@@ -1,0 +1,12 @@
+---
+service_category: database
+service_title: Distributed Cache Service
+service_type: dcs
+service_uri: distributed-cache-service
+teams:
+  - name: docs-paas-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

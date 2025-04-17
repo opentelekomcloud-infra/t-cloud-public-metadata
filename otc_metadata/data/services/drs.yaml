@@ -1,0 +1,12 @@
+---
+service_category: database
+service_title: Data Replication Service
+service_type: drs
+service_uri: data-replication-service
+teams:
+  - name: docs-database-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

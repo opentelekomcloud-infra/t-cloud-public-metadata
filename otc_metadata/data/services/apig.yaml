@@ -1,5 +1,4 @@
 ---
-environment: public
 is_global: false
 service_category: application
 service_title: API Gateway (APIG)
@@ -7,6 +6,7 @@ service_type: apig
 service_uri: api-gateway
 cloud_environments:
   - name: eu_de
+    visibility: public
 teams:
   - name: docs-paas-rw
     permission: write

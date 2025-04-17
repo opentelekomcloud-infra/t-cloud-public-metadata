@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/dms
+html_location: docs/dms/best-practice
+link: /distributed-message-service/best-practice/
+rst_location: doc/best-practice/source
+service_type: dms
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

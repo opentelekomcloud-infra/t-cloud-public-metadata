@@ -1,0 +1,13 @@
+---
+hc_location: tg/dws
+html_location: docs/dws/tool
+link: /data-warehouse-service/tool-guide/
+rst_location: doc/tool/source
+service_type: dws
+title: Tool Guide
+type: tool-guide
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/drs
+html_location: docs/drs/best-practice
+link: /data-replication-service/best-practice/
+rst_location: doc/best-practice/source
+service_type: drs
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

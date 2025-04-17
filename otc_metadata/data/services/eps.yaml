@@ -1,0 +1,12 @@
+---
+service_category: security-services
+service_title: Enterprise Project Service
+service_type: eps
+service_uri: enterprise-project-service
+teams:
+  - name: docs-security-services-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

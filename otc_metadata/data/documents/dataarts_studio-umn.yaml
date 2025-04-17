@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/dataartsstudio
+html_location: docs/dataartsstudio/umn
+link: /data-arts-studio/umn/
+rst_location: umn/source
+service_type: dataarts_studio
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

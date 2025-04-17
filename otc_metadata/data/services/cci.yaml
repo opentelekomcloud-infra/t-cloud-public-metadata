@@ -1,5 +1,4 @@
 ---
-environment: public
 service_category: container
 service_title: Cloud Container Instance
 service_type: cci
@@ -9,3 +8,5 @@ teams:
     permission: write
 cloud_environments:
   - name: eu_de
+    visibility: public
+is_global: false

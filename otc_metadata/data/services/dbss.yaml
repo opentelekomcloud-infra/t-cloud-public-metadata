@@ -1,0 +1,12 @@
+---
+service_category: security-services
+service_title: Database Security Service
+service_type: dbss
+service_uri: database-security-service
+teams:
+  - name: docs-security-services-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

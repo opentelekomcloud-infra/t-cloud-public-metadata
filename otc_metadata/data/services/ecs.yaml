@@ -1,0 +1,14 @@
+---
+service_category: compute
+service_title: Elastic Cloud Server
+service_type: ecs
+service_uri: elastic-cloud-server
+teams:
+  - name: docs-compute-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public
+is_global: false

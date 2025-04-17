@@ -1,0 +1,13 @@
+---
+hc_location: api/er
+html_location: docs/er/api-ref
+link: /enterprise-router/api-ref/
+rst_location: api-ref/source
+service_type: er
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

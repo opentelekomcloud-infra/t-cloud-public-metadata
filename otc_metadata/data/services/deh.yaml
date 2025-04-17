@@ -1,0 +1,14 @@
+---
+service_category: compute
+service_title: Dedicated Host
+service_type: deh
+service_uri: dedicated-host
+teams:
+  - name: docs-compute-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public
+is_global: false

@@ -7,6 +7,7 @@ service_type: testservice
 service_uri: testservice
 cloud_environments:
   - name: eu_de
+    visibility: internal
 teams:
   - name: docs-security-services-rw
     permission: write

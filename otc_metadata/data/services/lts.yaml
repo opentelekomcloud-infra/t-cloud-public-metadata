@@ -1,0 +1,13 @@
+---
+service_category: md
+service_title: Log Tank Service
+service_type: lts
+service_uri: log-tank-service
+teams:
+  - name: docs-paas-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

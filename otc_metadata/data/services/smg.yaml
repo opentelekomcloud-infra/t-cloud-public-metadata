@@ -1,0 +1,12 @@
+---
+service_category: network
+service_title: Secure Mail Gateway
+service_type: smg
+service_uri: secure-mail-gateway
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

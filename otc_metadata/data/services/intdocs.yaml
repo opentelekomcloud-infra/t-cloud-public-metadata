@@ -1,0 +1,12 @@
+---  
+service_category: other
+service_title: Internal Documentation
+service_type: intdocs
+service_uri: internal-documentation
+teams:
+  - name: docs-eco-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

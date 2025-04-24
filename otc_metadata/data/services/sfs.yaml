@@ -1,0 +1,12 @@
+---
+service_category: storage
+service_title: Scalable File Service
+service_type: sfs
+service_uri: scalable-file-service
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

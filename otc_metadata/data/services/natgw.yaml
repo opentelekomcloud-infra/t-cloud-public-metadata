@@ -1,0 +1,13 @@
+---
+service_category: network
+service_title: NAT Gateway
+service_type: natgw
+service_uri: nat-gateway
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

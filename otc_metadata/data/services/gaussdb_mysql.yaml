@@ -1,0 +1,12 @@
+---
+service_category: database
+service_title: GaussDB (for MySQL)
+service_type: gaussdb_mysql
+service_uri: gaussdb-mysql
+teams:
+  - name: docs-database-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

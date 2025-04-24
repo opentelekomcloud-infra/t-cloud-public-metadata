@@ -1,0 +1,13 @@
+---
+service_category: storage
+service_title: Storage Disaster Recovery Service
+service_type: sdrs
+service_uri: storage-disaster-recovery-service
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

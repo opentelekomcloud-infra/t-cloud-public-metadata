@@ -1,0 +1,12 @@
+---
+service_category: other
+service_title: Marketplace
+service_type: mkp
+service_uri: marketplace
+teams:
+  - name: docs-3rd-party-integration-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

@@ -1,0 +1,12 @@
+---
+service_category: big_data
+service_title: Optical Character Recognition
+service_type: ocr
+service_uri: optical-character-recognition
+teams:
+  - name: docs-bigdata-ai-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

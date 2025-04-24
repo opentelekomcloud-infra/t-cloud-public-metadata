@@ -1,0 +1,12 @@
+---
+service_category: storage
+service_title: Volume Backup Service
+service_type: vbs
+service_uri: volume-backup-service
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

@@ -1,0 +1,13 @@
+---
+environment: public
+service_category: compute
+service_title: FunctionGraph
+service_type: fg
+service_uri: function-graph
+teams:
+  - name: docs-paas-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

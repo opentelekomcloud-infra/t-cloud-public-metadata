@@ -1,0 +1,12 @@
+---
+service_category: database
+service_title: GaussDB (openGauss)
+service_type: opengauss
+service_uri: gaussdb-opengauss
+teams:
+  - name: docs-database-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

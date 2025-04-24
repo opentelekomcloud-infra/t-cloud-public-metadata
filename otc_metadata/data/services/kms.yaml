@@ -1,0 +1,13 @@
+---
+service_category: security-services
+service_title: Key Management Service
+service_type: kms
+service_uri: key-management-service
+teams:
+  - name: docs-security-services-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

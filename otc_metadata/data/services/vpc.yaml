@@ -1,0 +1,13 @@
+---
+service_category: network
+service_title: Virtual Private Cloud
+service_type: vpc
+service_uri: virtual-private-cloud
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

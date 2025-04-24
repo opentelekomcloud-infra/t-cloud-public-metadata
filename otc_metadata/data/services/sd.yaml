@@ -1,0 +1,13 @@
+---
+service_category: other
+service_title: Status Dashboard
+service_type: sd
+service_uri: status-dashboard
+teams:
+  - name: docs-eco-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

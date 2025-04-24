@@ -1,0 +1,13 @@
+---
+service_category: security-services
+service_title: Identity and Access Management
+service_type: iam
+service_uri: identity-access-management
+teams:
+  - name: docs-security-services-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

@@ -1,0 +1,12 @@
+---
+service_category: md
+service_title: Resource Formation Service
+service_type: rfs
+service_uri: resource-formation-service
+teams:
+  - name: docs-cms-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

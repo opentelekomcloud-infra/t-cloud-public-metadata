@@ -1,0 +1,12 @@
+---
+service_category: storage
+service_title: Object Storage Service 3rd Party
+service_type: obs_3rd_party
+service_uri: object-storage-service-3rd-party
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

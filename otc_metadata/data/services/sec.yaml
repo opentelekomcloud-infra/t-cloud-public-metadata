@@ -1,0 +1,12 @@
+---
+service_category: other
+service_title: Security
+service_type: sec
+service_uri: security
+teams:
+  - name: docs-eco-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: hidden
+is_global: false

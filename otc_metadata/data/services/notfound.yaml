@@ -1,0 +1,12 @@
+---
+service_category: other
+service_title: Page Not Found
+service_type: pagenotfound
+service_uri: page-not-found
+teams:
+  - name: docs-eco-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: hidden
+is_global: false

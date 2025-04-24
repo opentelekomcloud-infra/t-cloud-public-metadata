@@ -1,0 +1,13 @@
+---
+service_category: container
+service_title: Software Repository for Containers
+service_type: swr
+service_uri: software-repository-container
+teams:
+  - name: docs-container-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

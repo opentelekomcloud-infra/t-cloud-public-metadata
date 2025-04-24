@@ -1,0 +1,13 @@
+---
+service_category: network
+service_title: Virtual Private Network
+service_type: vpn
+service_uri: virtual-private-network
+teams:
+  - name: docs-network-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

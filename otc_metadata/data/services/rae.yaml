@@ -1,0 +1,13 @@
+---
+service_category: other
+service_title: Regions and Endpoints
+service_type: rae
+service_uri: regions-and-endpoints
+teams:
+  - name: docs-eco-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: hidden
+  - name: swiss
+    visibility: hidden

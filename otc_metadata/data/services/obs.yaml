@@ -1,0 +1,14 @@
+---
+environment: public
+service_category: storage
+service_title: Object Storage Service
+service_type: obs
+service_uri: object-storage-service
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

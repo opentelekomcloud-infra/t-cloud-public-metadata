@@ -1,0 +1,13 @@
+---
+service_category: md
+service_title: Tag Management Service
+service_type: tms
+service_uri: tag-management-service
+teams:
+  - name: docs-cms-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

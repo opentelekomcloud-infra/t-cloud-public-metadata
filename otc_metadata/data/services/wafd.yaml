@@ -1,0 +1,13 @@
+---
+service_category: security-services
+service_title: Dedicated Web Application Firewall
+service_type: wafd
+service_uri: web-application-firewall-dedicated
+teams:
+  - name: docs-security-services-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+  - name: swiss
+    visibility: public

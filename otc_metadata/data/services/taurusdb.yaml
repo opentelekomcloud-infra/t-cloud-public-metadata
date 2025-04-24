@@ -1,0 +1,12 @@
+---
+service_category: database
+service_title: TaurusDB
+service_type: taurusdb
+service_uri: taurusdb
+teams:
+  - name: docs-database-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

@@ -1,0 +1,12 @@
+---
+service_category: other
+service_title: Price Calculator
+service_type: pc
+service_uri: price-calculator
+teams:
+  - name: docs-oss-bss-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

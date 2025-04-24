@@ -1,0 +1,12 @@
+---
+service_category: security-services
+service_title: Host Security Service
+service_type: hss
+service_uri: host-security-service
+teams:
+  - name: docs-security-services-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: public
+is_global: false

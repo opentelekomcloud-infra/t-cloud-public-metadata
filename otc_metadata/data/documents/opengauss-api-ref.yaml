@@ -1,0 +1,13 @@
+---
+hc_location: api/opengauss
+html_location: docs/opengauss/api-ref
+link: /gaussdb-opengauss/api-ref/
+rst_location: api-ref/source
+service_type: opengauss
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

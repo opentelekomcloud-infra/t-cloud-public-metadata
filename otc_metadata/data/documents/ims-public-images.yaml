@@ -1,0 +1,12 @@
+---
+environment: public
+link: /image-management-service/public-images/
+rst_location: doc/public-images/source
+service_type: ims
+title: Public Image Introduction
+type: public-images
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

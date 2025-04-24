@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/iam
+html_location: docs/iam/umn
+link: /identity-access-management/umn/
+rst_location: umn/source
+service_type: iam
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

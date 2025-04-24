@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/ocr
+html_location: docs/ocr/umn
+link: /optical-character-recognition/umn/
+rst_location: umn/source
+service_type: ocr
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

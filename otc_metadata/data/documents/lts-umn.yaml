@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/lts
+html_location: docs/lts/umn
+link: /log-tank-service/umn/
+rst_location: umn/source
+service_type: lts
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

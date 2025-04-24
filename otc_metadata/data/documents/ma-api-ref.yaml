@@ -1,0 +1,13 @@
+---
+hc_location: api/modelarts
+html_location: docs/modelarts/api-ref
+link: /modelarts/api-ref/
+rst_location: api-ref/source
+service_type: ma
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

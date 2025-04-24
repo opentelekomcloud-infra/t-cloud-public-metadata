@@ -1,0 +1,17 @@
+---
+hc_location: permissions
+html_location: docs/iam/permissions
+link: /identity-access-management/permissions/
+rst_location: doc/permissions/source
+service_type: iam
+title: Permissions
+type: permissions
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

@@ -1,0 +1,13 @@
+---
+hc_location: api/functiongraph
+html_location: docs/fg/api-ref
+link: /function-graph/api-ref/
+rst_location: api-ref/source
+service_type: fg
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

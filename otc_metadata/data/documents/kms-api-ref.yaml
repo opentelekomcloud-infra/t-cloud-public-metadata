@@ -1,0 +1,17 @@
+---
+hc_location: api/kms
+html_location: docs/kms/api-ref
+link: /key-management-service/api-ref/
+rst_location: api-ref/source
+service_type: kms
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

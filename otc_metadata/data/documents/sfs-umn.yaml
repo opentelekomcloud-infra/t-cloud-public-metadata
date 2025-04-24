@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/sfs
+html_location: docs/sfs/umn
+link: /scalable-file-service/umn/
+rst_location: umn/source
+service_type: sfs
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

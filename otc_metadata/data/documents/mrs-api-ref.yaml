@@ -1,0 +1,13 @@
+---
+hc_location: api/mrs
+html_location: docs/mrs/api-ref
+link: /mapreduce-service/api-ref/
+rst_location: api-ref/source
+service_type: mrs
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

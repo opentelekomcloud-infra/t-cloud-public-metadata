@@ -1,0 +1,13 @@
+---
+hc_location: pfs/obs
+html_location: docs/obs/pfs
+link: /object-storage-service/parallel-file-system/
+rst_location: doc/parallel-file-system/source
+service_type: obs
+title: Parallel File System (PFS)
+type: parallel-file-system
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

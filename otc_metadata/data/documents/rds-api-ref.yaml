@@ -1,0 +1,17 @@
+---
+hc_location: api/rds
+html_location: docs/rds/api-ref
+link: /relational-database-service/api-ref/
+rst_location: api-ref/source
+service_type: rds
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

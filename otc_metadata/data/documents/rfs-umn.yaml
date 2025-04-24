@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/aos
+html_location: docs/rfs/umn
+link: /resource-formation-service/umn/
+rst_location: umn/source
+service_type: rfs
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

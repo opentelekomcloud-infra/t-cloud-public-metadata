@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/mrs
+html_location: docs/mrs/umn
+link: /mapreduce-service/umn/
+rst_location: umn/source
+service_type: mrs
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

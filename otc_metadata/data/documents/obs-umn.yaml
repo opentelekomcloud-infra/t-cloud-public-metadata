@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/obs
+html_location: docs/obs/umn
+link: /object-storage-service/umn/
+rst_location: umn/source
+service_type: obs
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

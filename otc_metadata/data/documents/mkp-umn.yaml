@@ -1,0 +1,14 @@
+---
+hc_location: usermanual/mkp
+html_location: docs/mkp/umn
+link: /marketplace/umn/
+rst_location: umn/source
+service_type: mkp
+title: User Guide
+type: umn
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

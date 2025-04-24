@@ -1,0 +1,13 @@
+---
+hc_location: perms-cfg/obs
+html_location: docs/obs/perms-cfg
+link: /object-storage-service/permissions-configuration-guide/
+rst_location: doc/permissions-configuration-guide/source
+service_type: obs
+title: Permissions Configuration Guide
+type: permissions-configuration-guide
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

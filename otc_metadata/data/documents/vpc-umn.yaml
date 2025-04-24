@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/vpc
+html_location: docs/vpc/umn
+link: /virtual-private-cloud/umn/
+rst_location: umn/source
+service_type: vpc
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

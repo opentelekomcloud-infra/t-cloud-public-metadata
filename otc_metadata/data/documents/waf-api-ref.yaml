@@ -1,0 +1,13 @@
+---
+hc_location: api/waf
+html_location: docs/waf/api-ref
+link: /web-application-firewall/api-ref/
+rst_location: api-ref/source
+service_type: waf
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

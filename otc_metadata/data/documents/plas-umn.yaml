@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/plas
+html_location: docs/plas/umn
+link: /private-link-access-service/umn/
+rst_location: umn/source
+service_type: plas
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

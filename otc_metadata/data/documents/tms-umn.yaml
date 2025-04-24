@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/tms
+html_location: docs/tms/umn
+link: /tag-management-service/umn/
+rst_location: umn/source
+service_type: tms
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

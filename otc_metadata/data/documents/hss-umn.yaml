@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/hss2.0
+html_location: docs/hss/umn
+link: /host-security-service/umn/
+rst_location: umn/source
+service_type: hss
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

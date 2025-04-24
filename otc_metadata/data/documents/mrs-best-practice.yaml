@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/mrs
+html_location: docs/mrs/best-practice
+link: /mapreduce-service/best-practice/
+rst_location: doc/best-practice/source
+service_type: mrs
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: false

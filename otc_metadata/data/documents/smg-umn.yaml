@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/smg
+link: /secure-mail-gateway/umn/
+rst_location: umn/source
+service_type: smg
+title: User Guide
+type: umn
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

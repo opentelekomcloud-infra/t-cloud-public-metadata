@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/nat
+html_location: docs/natgw/umn
+link: /nat-gateway/umn/
+rst_location: umn/source
+service_type: natgw
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

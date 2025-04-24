@@ -1,0 +1,13 @@
+---
+hc_location: sdk/modelarts
+html_location: docs/modelarts/sdk-ref
+link: /modelarts/sdk-ref/
+rst_location: doc/sdk-ref/source
+service_type: ma
+title: ModelArts Software Development Kit (ModelArts SDK)
+type: sdk-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

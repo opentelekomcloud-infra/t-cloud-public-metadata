@@ -1,0 +1,13 @@
+---
+hc_location: api/ocr
+html_location: docs/ocr/api-ref
+link: /optical-character-recognition/api-ref/
+rst_location: api-ref/source
+service_type: ocr
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

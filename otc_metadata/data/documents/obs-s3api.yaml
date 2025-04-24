@@ -1,0 +1,17 @@
+---
+hc_location: api_obs/obs
+html_location: docs/obs/s3api
+link: /object-storage-service/s3api/
+rst_location: doc/s3api/source
+service_type: obs
+title: S3 API Reference
+type: s3api
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

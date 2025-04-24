@@ -1,0 +1,17 @@
+---
+hc_location: browsertg/obs
+html_location: docs/obs/tool
+link: /object-storage-service/tool-guide/
+rst_location: doc/tool/source
+service_type: obs
+title: Tool Guide (OBS Browser)
+type: tool-guide
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

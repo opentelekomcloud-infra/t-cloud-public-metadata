@@ -1,0 +1,13 @@
+---
+hc_location: api/aos
+html_location: docs/rfs/api-ref
+link: /resource-formation-service/api-ref/
+rst_location: api-ref/source
+service_type: rfs
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

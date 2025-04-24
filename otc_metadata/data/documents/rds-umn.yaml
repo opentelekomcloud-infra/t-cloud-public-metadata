@@ -1,0 +1,17 @@
+---
+hc_location: usermanual/rds
+html_location: docs/rds/umn
+link: /relational-database-service/umn/
+rst_location: umn/source
+service_type: rds
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

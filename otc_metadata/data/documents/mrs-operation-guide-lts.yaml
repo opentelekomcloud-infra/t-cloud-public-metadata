@@ -1,0 +1,13 @@
+---
+hc_location: cmpntguide-lts/mrs
+html_location: docs/mrs/component-operation-guide-lts
+link: /mapreduce-service/operation-guide-lts/
+rst_location: doc/component-operation-guide-lts/source
+service_type: mrs
+title: Component Operation Guide (LTS)
+type: operation-guide-lts
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

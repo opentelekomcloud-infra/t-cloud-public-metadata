@@ -1,0 +1,17 @@
+---
+hc_location: api/dwaf
+html_location: docs/wafd/api-ref
+link: /web-application-firewall-dedicated/api-ref/
+rst_location: api-ref/source
+service_type: wafd
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

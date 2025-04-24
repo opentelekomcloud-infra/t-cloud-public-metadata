@@ -1,0 +1,13 @@
+---
+hc_location: api/gaussdb
+html_location: docs/gaussdb_mysql/api-ref
+link: /gaussdb-mysql/api-ref/
+rst_location: api-ref/source
+service_type: gaussdb_mysql
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

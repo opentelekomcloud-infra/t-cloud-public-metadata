@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/taurusdb
+html_location: docs/taurusdb/umn
+link: /taurusdb/umn/
+pdf_enabled: true
+service_type: taurusdb
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

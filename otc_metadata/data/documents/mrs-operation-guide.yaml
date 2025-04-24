@@ -1,0 +1,13 @@
+---
+hc_location: cmpntguide/mrs
+html_location: docs/mrs/component-operation-guide
+link: /mapreduce-service/operation-guide/
+rst_location: doc/component-operation-guide/source
+service_type: mrs
+title: Component Operation Guide
+type: operation-guide
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

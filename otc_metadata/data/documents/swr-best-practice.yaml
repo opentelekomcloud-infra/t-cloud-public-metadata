@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/swr
+html_location: docs/swr/best-practice
+link: /software-repository-container/best-practice/
+rst_location: doc/best-practice/source
+service_type: swr
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

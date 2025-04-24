@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/sd
+html_location: docs/sd/umn
+link: /status-dashboard/umn/
+rst_location: umn/source
+service_type: sd
+title: User Guide
+type: umn
+cloud_environments:
+  - name: swiss
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

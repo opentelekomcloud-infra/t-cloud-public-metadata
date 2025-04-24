@@ -1,0 +1,13 @@
+---
+hc_location: api/hss2.0
+html_location: docs/hss/api-ref
+link: /host-security-service/api-ref/
+rst_location: api-ref/source
+service_type: hss
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

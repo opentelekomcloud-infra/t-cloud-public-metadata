@@ -1,0 +1,14 @@
+---
+hc_location: bestpractice/natgw
+html_location: docs/natgw/best-practice
+link: /nat-gateway/best-practice/
+rst_location: doc/best-practice/source
+service_type: natgw
+title: Best Practice
+type: best-practice
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: public
+    pdf_enabled: true

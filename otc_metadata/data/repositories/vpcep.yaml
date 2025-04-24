@@ -1,0 +1,23 @@
+---
+service_type: vpcep
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/vpc-endpoint
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/vpc-endpoint
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/vpc-endpoint
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/vpc-endpoint
+    type: gitea
+    cloud_environments:
+      - swiss

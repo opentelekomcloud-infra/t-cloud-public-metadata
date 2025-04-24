@@ -1,0 +1,23 @@
+---
+service_type: smn
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/simple-message-notification
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/simple-message-notification
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/simple-message-notification
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/simple-message-notification
+    type: gitea
+    cloud_environments:
+      - swiss

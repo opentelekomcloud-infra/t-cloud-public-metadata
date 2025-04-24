@@ -1,0 +1,23 @@
+---
+service_type: obs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/object-storage-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/object-storage-service
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/object-storage-service
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/object-storage-service
+    type: gitea
+    cloud_environments:
+      - swiss

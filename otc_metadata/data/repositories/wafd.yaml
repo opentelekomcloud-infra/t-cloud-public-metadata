@@ -1,0 +1,23 @@
+---
+service_type: wafd
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/web-application-firewall-dedicated
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/web-application-firewall-dedicated
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/web-application-firewall-dedicated
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/web-application-firewall-dedicated
+    type: gitea
+    cloud_environments:
+      - swiss

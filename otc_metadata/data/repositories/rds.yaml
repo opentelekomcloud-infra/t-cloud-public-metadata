@@ -1,0 +1,23 @@
+---
+service_type: rds
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/relational-database-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/relational-database-service
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/relational-database-service
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/relational-database-service
+    type: gitea
+    cloud_environments:
+      - swiss

@@ -1,0 +1,23 @@
+---
+service_type: ims
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/image-management-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/image-management-service
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/image-management-service
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/image-management-service
+    type: gitea
+    cloud_environments:
+      - swiss

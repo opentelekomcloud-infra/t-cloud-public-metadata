@@ -1,0 +1,23 @@
+---
+service_type: lts
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/log-tank-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/log-tank-service
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/log-tank-service
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/log-tank-service
+    type: gitea
+    cloud_environments:
+      - swiss

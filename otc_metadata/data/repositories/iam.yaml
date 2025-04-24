@@ -1,0 +1,23 @@
+---
+service_type: iam
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/identity-access-management
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/identity-access-management
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/identity-access-management
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/identity-access-management
+    type: gitea
+    cloud_environments:
+      - swiss

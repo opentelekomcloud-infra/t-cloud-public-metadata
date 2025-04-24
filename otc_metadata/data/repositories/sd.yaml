@@ -1,0 +1,23 @@
+---
+service_type: sd
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/status-dashboard
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/status-dashboard
+    type: gitea
+    cloud_environments:
+      - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/status-dashboard
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/status-dashboard
+    type: gitea
+    cloud_environments:
+      - swiss

@@ -1,0 +1,13 @@
+---
+service_type: rfs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/resource-formation-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/resource-formation-service
+    type: gitea
+    cloud_environments:
+      - eu_de

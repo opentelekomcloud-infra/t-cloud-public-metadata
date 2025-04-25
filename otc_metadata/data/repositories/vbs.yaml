@@ -1,0 +1,13 @@
+---
+service_type: vbs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/volume-backup-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/volume-backup-service
+    type: gitea
+    cloud_environments:
+      - eu_de

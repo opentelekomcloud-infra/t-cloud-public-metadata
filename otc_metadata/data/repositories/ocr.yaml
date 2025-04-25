@@ -1,0 +1,13 @@
+---
+service_type: ocr
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/optical-character-recognition
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/optical-character-recognition
+    type: gitea
+    cloud_environments:
+      - eu_de

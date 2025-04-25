@@ -1,0 +1,13 @@
+---
+service_type: fg
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/function-graph
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/function-graph
+    type: gitea
+    cloud_environments:
+      - eu_de

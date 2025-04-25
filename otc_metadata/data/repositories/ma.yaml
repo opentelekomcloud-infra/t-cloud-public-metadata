@@ -1,0 +1,13 @@
+---
+service_type: ma
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/modelarts
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/modelarts
+    type: gitea
+    cloud_environments:
+      - eu_de

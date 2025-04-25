@@ -1,0 +1,13 @@
+---
+service_type: mkp
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/marketplace
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/marketplace
+    type: gitea
+    cloud_environments:
+      - eu_de

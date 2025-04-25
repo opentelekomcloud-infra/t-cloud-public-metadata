@@ -1,0 +1,13 @@
+---
+service_type: sec
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/security
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/security
+    type: gitea
+    cloud_environments:
+      - eu_de

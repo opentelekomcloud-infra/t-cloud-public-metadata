@@ -1,0 +1,13 @@
+---
+service_type: sfs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/scalable-file-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/scalable-file-service
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -1,0 +1,13 @@
+---
+service_type: pc
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/price-calculator
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/price-calculator
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -1,0 +1,8 @@
+---
+service_type: notfound
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/page-not-found
+    type: github
+    cloud_environments:
+      - eu_de

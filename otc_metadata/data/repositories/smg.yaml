@@ -1,0 +1,13 @@
+---
+service_type: smg
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/secure-mail-gateway
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/secure-mail-gateway
+    type: gitea
+    cloud_environments:
+      - eu_de

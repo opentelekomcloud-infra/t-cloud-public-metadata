@@ -1,0 +1,13 @@
+---
+service_type: gaussdb_mysql
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/gaussdb-mysql
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/gaussdb-mysql
+    type: gitea
+    cloud_environments:
+      - eu_de

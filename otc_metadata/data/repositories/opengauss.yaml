@@ -1,0 +1,13 @@
+---
+service_type: opengauss
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/gaussdb-opengauss
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/gaussdb-opengauss
+    type: gitea
+    cloud_environments:
+      - eu_de

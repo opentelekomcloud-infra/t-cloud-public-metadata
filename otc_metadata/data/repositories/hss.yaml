@@ -1,0 +1,13 @@
+---
+service_type: hss
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/host-security-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/host-security-service
+    type: gitea
+    cloud_environments:
+      - eu_de

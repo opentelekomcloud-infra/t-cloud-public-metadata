@@ -1,0 +1,8 @@
+---
+service_type: intdocs
+repositories:
+  - environment: internal
+    repo: docs/internal-documentation
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -1,0 +1,13 @@
+---
+service_type: obs_3rd_party
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/object-storage-service-3rd-party
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/object-storage-service-3rd-party
+    type: gitea
+    cloud_environments:
+      - eu_de

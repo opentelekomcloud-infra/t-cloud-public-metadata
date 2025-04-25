@@ -1,0 +1,13 @@
+---
+service_type: geminidb
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/geminidb
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/geminidb
+    type: gitea
+    cloud_environments:
+      - eu_de

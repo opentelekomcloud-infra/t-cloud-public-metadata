@@ -1,0 +1,13 @@
+---
+service_type: plas
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/private-link-access-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/private-link-access-service
+    type: gitea
+    cloud_environments:
+      - eu_de

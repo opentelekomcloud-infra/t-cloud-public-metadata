@@ -1,0 +1,13 @@
+---
+service_type: mrs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/mapreduce-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/mapreduce-service
+    type: gitea
+    cloud_environments:
+      - eu_de

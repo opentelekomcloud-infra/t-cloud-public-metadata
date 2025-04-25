@@ -8,3 +8,4 @@ service_uri: glossary
 teams:
 - name: docs-eco-rw
   permission: write
+is_global: true

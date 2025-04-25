@@ -11,3 +11,4 @@ cloud_environments:
 teams:
   - name: docs-security-services-rw
     permission: write
+is_global: false

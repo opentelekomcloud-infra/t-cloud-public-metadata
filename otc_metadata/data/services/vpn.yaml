@@ -11,3 +11,4 @@ cloud_environments:
     visibility: public
   - name: swiss
     visibility: public
+is_global: false

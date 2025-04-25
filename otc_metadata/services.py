@@ -417,3 +417,26 @@ class Services(object):
                     res[i]["repositories"] = repositories["repositories"]
                     break
         return res
+    
+    def all_services_with_categories(self, cloud_environment, environment):
+        """Retrieve all services sorted by categories
+        """
+        res = self.service_categories
+        for i, category in enumerate(res):
+            res[i]["services"] = []
+        for srv in self.all_services:
+            if environment and cloud_environment:
+                cloud_environment_check = False
+                if srv["is_global"] is not True:
+                    for srv_cloud_environment in srv["cloud_environments"]:
+                        if srv_cloud_environment["name"] == cloud_environment:
+                            if srv_cloud_environment["visibility"] == environment:
+                                cloud_environment_check = True
+                        else:
+                            continue
+                    if cloud_environment_check is False:
+                        continue
+            for i, category in enumerate(res):
+                if category["name"] == srv["service_category"]:
+                    res[i]["services"].append(srv)
+        return res

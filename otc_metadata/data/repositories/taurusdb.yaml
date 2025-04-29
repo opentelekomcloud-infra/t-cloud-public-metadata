@@ -1,0 +1,13 @@
+---
+service_type: taurusdb
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/taurusdb
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/taurusdb
+    type: gitea
+    cloud_environments:
+      - eu_de

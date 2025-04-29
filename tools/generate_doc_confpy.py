@@ -118,7 +118,7 @@ def process_repositories(args, service):
 
     if not target_repo:
         logging.info(
-            f"No repository service {service['service_title']}"
+            f"No repository for service {service['service_title']} "
             f"for environment {args.target_environment} in cloud_environment {args.cloud_environment}"
         )
         return

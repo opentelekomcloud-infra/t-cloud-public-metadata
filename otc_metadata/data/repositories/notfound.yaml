@@ -1,5 +1,5 @@
 ---
-service_type: notfound
+service_type: pagenotfound
 repositories:
   - environment: public
     repo: opentelekomcloud-docs/page-not-found

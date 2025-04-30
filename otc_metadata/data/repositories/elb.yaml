@@ -11,3 +11,13 @@ repositories:
     type: gitea
     cloud_environments:
       - eu_de
+  - environment: public
+    repo: opentelekomcloud-docs-swiss/elastic-load-balancing
+    type: github
+    cloud_environments:
+      - swiss
+  - environment: internal
+    repo: docs-swiss/elastic-load-balancing
+    type: gitea
+    cloud_environments:
+      - swiss

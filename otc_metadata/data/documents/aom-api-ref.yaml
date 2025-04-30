@@ -1,11 +1,11 @@
 ---
-hc_location: usermanual/aom
-html_location: docs/aom/umn
-link: /application-operations-management/umn/
-rst_location: umn/source
+hc_location: api/aom
+html_location: docs/aom/api-ref
+link: /application-operations-management/api-ref/
+rst_location: api-ref/source
 service_type: aom
-title: User Guide
-type: umn
+title: API Reference
+type: api-ref
 cloud_environments:
   - name: eu_de
     visibility: public

@@ -2,6 +2,7 @@
 hc_location: usermanual/taurusdb
 html_location: docs/taurusdb/umn
 link: /taurusdb/umn/
+rst_location: umn/source
 pdf_enabled: true
 service_type: taurusdb
 title: User Guide

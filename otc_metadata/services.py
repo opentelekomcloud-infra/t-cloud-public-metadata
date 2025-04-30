@@ -339,6 +339,7 @@ class Services(object):
                 if not internal_exists:
                     continue
             for doc in self.all_docs:
+                print(doc)
                 if (
                     "html_location" in doc
                     and doc["service_type"] == srv_res["service_type"]

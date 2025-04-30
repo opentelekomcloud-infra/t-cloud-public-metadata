@@ -275,6 +275,7 @@ def process_repositories(args, service):
             context["otcdocs_search_environment"] = "hc_de"
             context["otcdocs_search_index"] = "search_index_de"
         context["environment"] = args.target_environment
+        context["otcdocs_cloud_environment"] = args.cloud_environment
         sbv_title = (service["service_title"] + "\n"
                      + ('=' * len(service["service_title"])))
         context["sbv_title"] = sbv_title
@@ -317,6 +318,7 @@ def process_repositories(args, service):
 
         context["target_environment"] = args.target_environment
         context["service_type"] = service['service_type']
+        context["otcdocs_cloud_environment"] = args.cloud_environment
 
         tox_ini_content = tox_ini_template.render(**context)
         tox_ini_path = pathlib.Path(copy_to, "tox.ini")

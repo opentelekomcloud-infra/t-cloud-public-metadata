@@ -151,7 +151,7 @@ class Services(object):
                     continue
             for repositories in self.all_repositories:
                 if repositories["service_type"] == service["service_type"]:
-                    res["repositories"] = repositories["repositories"]
+                    res[cat]["repositories"] = repositories["repositories"]
             res[cat].setdefault("docs", [])
             res[cat]["docs"].append(res_doc)
         return res

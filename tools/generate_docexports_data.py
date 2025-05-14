@@ -24,7 +24,7 @@ def main():
     data = otc_metadata.services.Services()
     data._sort_data()
 
-    docs = data.docs_html_by_category(environment="internal",cloud_environment=args.cloud_environment)
+    docs = data.docs_html_by_category(environment="internal", cloud_environment=args.cloud_environment)
 
     # Filter out documents with "disable_import": True
     for category, services in docs['categories'].items():

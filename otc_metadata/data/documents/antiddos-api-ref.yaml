@@ -4,7 +4,7 @@ html_location: docs/antiddos/api-ref
 link: /anti-ddos/api-ref/
 rst_location: api-ref/source
 service_type: antiddos
-title: API Reference
+title: API Reference a
 type: api-ref
 cloud_environments:
   - name: eu_de

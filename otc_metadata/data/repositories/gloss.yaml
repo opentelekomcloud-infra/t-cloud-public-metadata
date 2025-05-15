@@ -5,9 +5,9 @@ repositories:
     repo: opentelekomcloud-docs/glossary
     type: github
     cloud_environments:
-      - 
+      - eu_de
   - environment: internal
     repo: docs/glossary
     type: gitea
     cloud_environments:
-      - 
+      - eu_de

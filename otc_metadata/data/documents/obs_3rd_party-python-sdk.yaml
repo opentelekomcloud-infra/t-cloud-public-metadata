@@ -5,7 +5,7 @@ link: /object-storage-service-3rd-party/python-sdk/
 rst_location: doc/python-sdk/source
 service_type: obs_3rd_party
 title: Python SDK
-type: 3rd_party_sdk
+type: python-sdk
 cloud_environments:
   - name: eu_de
     visibility: public

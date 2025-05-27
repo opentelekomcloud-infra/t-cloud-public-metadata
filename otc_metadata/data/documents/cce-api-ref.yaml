@@ -14,4 +14,4 @@ cloud_environments:
   - name: swiss
     visibility: public
     pdf_visibility: public
-    pdf_enabled: true
+    pdf_enabled: false

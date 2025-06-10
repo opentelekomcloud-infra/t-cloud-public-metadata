@@ -1,0 +1,12 @@
+---
+is_global: false
+service_category: container
+service_title: Ubiquitous Cloud Native Service
+service_type: ucs
+service_uri: ubiquitous-cloud-native-service
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+teams:
+  - name: docs-container-rw
+    permission: write

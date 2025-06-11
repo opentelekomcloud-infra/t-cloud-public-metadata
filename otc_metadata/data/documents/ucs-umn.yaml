@@ -1,0 +1,13 @@
+---
+hc_location: usermanual/ucs
+html_location: docs/ucs/umn
+link: /ubiquitous-cloud-native-service/umn/
+rst_location: umn/source
+service_type: ucs
+title: User Guide
+type: umn
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: internal
+    pdf_enabled: true

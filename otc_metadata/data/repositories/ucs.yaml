@@ -1,0 +1,13 @@
+---
+service_type: ucs
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/ubiquitous-cloud-native-service
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/ubiquitous-cloud-native-service
+    type: gitea
+    cloud_environments:
+      - eu_de

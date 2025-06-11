@@ -2,7 +2,7 @@
 
 Defines the documentation repositories associated with each service for both internal and public environments. Used for resolving documentation sources and CI sync jobs.
 
-## 🔧 Example: `aom.yaml`
+## 🔧 Example: `ecs.yaml`
 
 ```yaml
 ---

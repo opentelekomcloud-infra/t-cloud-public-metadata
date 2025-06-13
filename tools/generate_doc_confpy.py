@@ -215,6 +215,7 @@ def process_repositories(args, service):
                 context["service_category"] = service['service_category']
                 context["service_title"] = service['service_title']
                 context["service_type"] = service['service_type']
+                context["service_environment"] = cloud_environment["visibility"]
                 context["otcdocs_cloud_environment"] = args.cloud_environment
 
                 conf_py_content = conf_py_template.render(**context)
@@ -276,6 +277,7 @@ def process_repositories(args, service):
             context["otcdocs_search_index"] = "search_index_de"
         context["environment"] = args.target_environment
         context["otcdocs_cloud_environment"] = args.cloud_environment
+        context["service_environment"] = args.target_environment
         sbv_title = (service["service_title"] + "\n"
                      + ('=' * len(service["service_title"])))
         context["sbv_title"] = sbv_title

@@ -1,0 +1,13 @@
+---
+hc_location: koosearch-api/css
+html_location: docs/css/koosearch-api-ref
+link: /cloud-search-service/koosearch-api-ref/
+rst_location: koosearch-api-ref/source
+service_type: css
+title: Koosearch API Reference
+type: koosearch-api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

@@ -8,6 +8,6 @@ title: Koosearch User Guide
 type: koosearch-umn
 cloud_environments:
   - name: eu_de
-    visibility: public
+    visibility: internal
     pdf_visibility: public
     pdf_enabled: true

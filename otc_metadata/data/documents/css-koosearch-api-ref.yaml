@@ -8,6 +8,6 @@ title: Koosearch API Reference
 type: koosearch-api-ref
 cloud_environments:
   - name: eu_de
-    visibility: public
+    visibility: internal
     pdf_visibility: public
     pdf_enabled: true

@@ -1,5 +1,4 @@
 ---
-environment: public
 service_category: compute
 service_title: FunctionGraph
 service_type: fg

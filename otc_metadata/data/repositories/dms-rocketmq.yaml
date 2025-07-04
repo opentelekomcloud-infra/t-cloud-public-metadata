@@ -1,0 +1,13 @@
+---
+service_type: dms_rocketmq
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/distributed-message-service-rocketmq
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/distributed-message-service-rocketmq
+    type: gitea
+    cloud_environments:
+      - eu_de

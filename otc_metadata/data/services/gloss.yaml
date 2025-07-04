@@ -1,5 +1,4 @@
 ---
-is_global: true
 service_category: other
 service_title: Glossary
 service_type: gloss
@@ -10,4 +9,4 @@ teams:
 cloud_environments:
   - name: eu_de
     visibility: hidden
-is_global: true
+is_global: false

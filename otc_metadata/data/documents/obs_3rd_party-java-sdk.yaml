@@ -1,0 +1,13 @@
+---
+hc_location: sdk/java-devg-obs
+html_location: docs/obs_3rd_party/java_sdk
+link: /object-storage-service-3rd-party/java-sdk/
+rst_location: doc/java-sdk/source
+service_type: obs_3rd_party
+title: Java SDK
+type: java-sdk
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

@@ -1,0 +1,13 @@
+---
+hc_location: sdk/c-devg-obs
+html_location: docs/obs_3rd_party/c_sdk
+link: /object-storage-service-3rd-party/c-sdk/
+rst_location: doc/c-sdk/source
+service_type: obs_3rd_party
+title: C SDK
+type: c-sdk
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

@@ -2,7 +2,7 @@
 hc_location: koosearch-usermanual/css
 html_location: docs/css/koosearch-umn
 link: /cloud-search-service/koosearch-umn/
-rst_location: koosearch-umn/source
+rst_location: doc/koosearch-umn/source
 service_type: css
 title: Koosearch User Guide
 type: koosearch-umn

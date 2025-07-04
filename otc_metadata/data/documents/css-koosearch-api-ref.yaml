@@ -2,7 +2,7 @@
 hc_location: koosearch-api/css
 html_location: docs/css/koosearch-api-ref
 link: /cloud-search-service/koosearch-api-ref/
-rst_location: koosearch-api-ref/source
+rst_location: doc/koosearch-api-ref/source
 service_type: css
 title: Koosearch API Reference
 type: koosearch-api-ref

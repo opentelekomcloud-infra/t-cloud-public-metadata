@@ -10,4 +10,4 @@ cloud_environments:
   - name: eu_de
     visibility: public
     pdf_visibility: public
-    pdf_enabled: false
+    pdf_enabled: true

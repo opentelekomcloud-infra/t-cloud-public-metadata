@@ -1,0 +1,13 @@
+---
+hc_location: sdk/go-devg-obs
+html_location: docs/obs_3rd_party/go_sdk
+link: /object-storage-service-3rd-party/go-sdk/
+rst_location: doc/go-sdk/source
+service_type: obs_3rd_party
+title: Go SDK
+type: go-sdk
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: false

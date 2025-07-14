@@ -1,0 +1,13 @@
+---
+service_type: bcc
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/business-continuity-center
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/business-continuity-center
+    type: gitea
+    cloud_environments:
+      - eu_de

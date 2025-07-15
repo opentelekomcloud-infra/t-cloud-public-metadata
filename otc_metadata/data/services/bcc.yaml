@@ -1,0 +1,12 @@
+---
+service_category: storage
+service_title: Business Continuity Center
+service_type: bcc
+service_uri: business-continuity-center
+teams:
+  - name: docs-storage-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

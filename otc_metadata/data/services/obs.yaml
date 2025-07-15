@@ -1,5 +1,4 @@
 ---
-environment: public
 service_category: storage
 service_title: Object Storage Service
 service_type: obs

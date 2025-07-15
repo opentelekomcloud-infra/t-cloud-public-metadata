@@ -1,0 +1,13 @@
+---
+hc_location: api/bcc
+html_location: docs/bcc/api-ref
+link: /business-continuity-center/api-ref/
+rst_location: api-ref/source
+service_type: bcc
+title: API Reference
+type: api-ref
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: internal
+    pdf_enabled: false

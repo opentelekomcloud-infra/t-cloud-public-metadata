@@ -6,6 +6,7 @@ rst_location: umn/source
 service_type: sd
 title: User Guide
 type: umn
+disable_import: true
 cloud_environments:
   - name: swiss
     visibility: public

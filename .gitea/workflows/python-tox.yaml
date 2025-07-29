@@ -1,18 +1,11 @@
-name: Run tox Check with latest version
+name: Run Tox Check
 
 on:
   pull_request:
-    types:
-      - opened
-      - reopened
-      - synchronize
-      - edited
+    types: [opened, reopened, synchronize, edited]
 
 jobs:
-  validate:
-    name: Using pre-defined check jobs
+  tox-py312:
     runs-on: ubuntu
-
     steps:
-    - name: Run Tox py check
-      uses: https://github.com/opentelekomcloud-infra/github-actions/.github/workflows/python-tox.yaml@v1
+      - uses: https://github.com/opentelekomcloud-infra/github-actions/.github/actions/tox-py-test@v1

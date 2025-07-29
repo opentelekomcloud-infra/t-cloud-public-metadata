@@ -10,4 +10,4 @@ on:
 
 jobs:
   test-tox-py3:
-    uses: opentelekomcloud-infra/github-actions/.github/workflows/python-tox.yaml@v1
+    uses: https://github.com/opentelekomcloud-infra/github-actions/.github/workflows/python-tox.yaml@v1

@@ -52,3 +52,4 @@ the key is :code:`service_type` which has the foreign key in the
 document can only be linked to one service.
 The key :code:`service_category` table is :code:`name` of the service category
 which is then used in the :code:`services` table as foreign key.
+

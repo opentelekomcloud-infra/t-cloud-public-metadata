@@ -468,9 +468,8 @@ class Services(object):
                     else:
                         continue
             else:
-                raise Exception("No cloud_environment or environments " \
-                "specified in function all_services_by_cloud_environment.")
-            
+                raise Exception("No cloud_environment or environments "
+                                "specified in function all_services_by_cloud_environment.")
 
         # Sort services
         res.sort(key=lambda x: x.get("service_title", "").lower())

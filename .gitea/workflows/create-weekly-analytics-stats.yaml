@@ -4,6 +4,7 @@ on:
   schedule:
     # 03:00 UTC = 04:00 CET
     - cron: "0 3 * * 1"
+  workflow_dispatch:
 
 jobs:
   run-analytics:

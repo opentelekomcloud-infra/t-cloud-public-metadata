@@ -31,8 +31,8 @@ jobs:
           UMAMI_USERNAME: ${{ secrets.UMAMI_USERNAME }}
           UMAMI_PASSWORD: ${{ secrets.UMAMI_PASSWORD }}
         run: |
-          chmod +x ./collect_statistics.py
-          ./collect_statistics.py \
+          chmod +x ./tools/collect_statistics.py
+          ./tools/collect_statistics.py \
             --website-id "${{ secrets.UMAMI_WEBSITE_ID }}" \
             --cloud-environment "eu_de" \
             --environment "public" \
@@ -43,7 +43,7 @@ jobs:
           UMAMI_USERNAME: ${{ secrets.UMAMI_USERNAME }}
           UMAMI_PASSWORD: ${{ secrets.UMAMI_PASSWORD }}
         run: |
-          ./collect_statistics.py \
+          ./tools/collect_statistics.py \
             --website-id "${{ secrets.UMAMI_WEBSITE_ID }}" \
             --cloud-environment "swiss" \
             --environment "public" \

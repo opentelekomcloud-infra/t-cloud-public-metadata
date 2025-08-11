@@ -7,6 +7,6 @@
   "rds",
   "sfs",
   "iam",
-  "config",
-  "elb"
+  "elb",
+  "apig"
 ]

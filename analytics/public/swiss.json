@@ -8,5 +8,5 @@
   "iam",
   "elb",
   "cbr",
-  "vpn"
+  "vpc"
 ]

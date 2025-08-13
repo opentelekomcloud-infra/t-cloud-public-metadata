@@ -14,7 +14,6 @@ __all__ = ["__version__", "Docs"]
 import pbr.version
 
 from otc_metadata.services import Services  # flake8: noqa
-from otc_metadata.analytics.data import AnalyticsData
 
 __version__ = pbr.version.VersionInfo("otc-metadata").version_string()
 _service_manager = None

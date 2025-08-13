@@ -6,6 +6,7 @@ rst_location: api-ref/source
 service_type: bcc
 title: API Reference
 type: api-ref
+disable_import: true
 cloud_environments:
   - name: eu_de
     visibility: internal

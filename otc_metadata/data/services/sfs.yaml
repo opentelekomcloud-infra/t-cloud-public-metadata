@@ -10,3 +10,4 @@ cloud_environments:
   - name: eu_de
     visibility: public
 is_global: false
+description: Scalable File Service (SFS) provides high-performance file storage that is scalable on demand. It can be shared with multiple Elastic Cloud Servers (ECS).

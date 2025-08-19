@@ -12,3 +12,4 @@ cloud_environments:
   - name: swiss
     visibility: public
 is_global: false
+description: Elastic Volume Service (EVS) offers scalable block storage for servers. With high reliability, high performance, and rich specifications, EVS disks can be used for distributed file systems, development and testing environments, data warehouse applications, and high-performance computing (HPC) scenarios to meet diverse service requirements.

@@ -10,3 +10,4 @@ cloud_environments:
 teams:
   - name: docs-paas-rw
     permission: write
+description: API Gateway (APIG) is a high-performance, high-availability, and high-security API hosting service that helps you build, manage, and deploy APIs at any scale. With just a few clicks, you can integrate internal systems, and selectively expose capabilities with minimal costs and risks.

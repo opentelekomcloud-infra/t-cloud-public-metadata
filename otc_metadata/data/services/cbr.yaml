@@ -12,3 +12,4 @@ cloud_environments:
     visibility: public
   - name: swiss
     visibility: public
+description: Cloud Backup and Recovery (CBR) allows you to back up cloud disks, elastic cloud servers, and bare metal servers, protecting the security and accuracy of your data to the greatest extent for service security.

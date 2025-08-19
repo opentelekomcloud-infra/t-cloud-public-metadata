@@ -12,3 +12,4 @@ cloud_environments:
   - name: swiss
     visibility: public
 is_global: false
+description: Identity and Access Management (IAM) provides a public cloud system (Open Telekom Cloud) with user identity management and access control.

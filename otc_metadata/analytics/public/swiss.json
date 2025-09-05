@@ -2,11 +2,11 @@
   "evs",
   "ims",
   "ecs",
-  "cce",
   "obs",
+  "cce",
+  "elb",
   "rds",
   "iam",
-  "elb",
-  "cbr",
-  "vpc"
+  "vpc",
+  "vpn"
 ]

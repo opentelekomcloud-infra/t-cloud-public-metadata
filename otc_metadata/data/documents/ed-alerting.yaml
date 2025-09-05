@@ -6,6 +6,6 @@ title: Alerting
 type: alerting
 cloud_environments:
   - name: eu_de
-    visibility: public
-    pdf_visibility: public
+    visibility: hidden
+    pdf_visibility: hidden
     pdf_enabled: true

@@ -41,7 +41,11 @@ commands =
   sphinx-minify --input-directory doc/build/html_temp/ --output-directory doc/build/html 
 {%- for doc in docs %}
   {[testenv:{{ doc.type }}]commands}
+  {#- To avoid hidden documents to be searchable -#}
+  {%- if (target_environment == 'internal' and doc.visibility != 'hidden')
+      or (target_environment == 'public' and doc.visibility == 'public') %}
   {[testenv:json-{{ doc.type }}]commands}
+  {%- endif %}
 {%- endfor %}
 
 {% if docs|length > 0 %}
@@ -90,6 +94,10 @@ commands =
   cp -av doc/build/html/{{ doc.type }} {{ doc.type }}/build/html
 {%- endif %}
 
+{#- To avoid hidden documents to be searchable -#}
+{%- if (target_environment == 'internal' and doc.visibility != 'hidden')
+      or (target_environment == 'public' and doc.visibility == 'public') %}
+
 # Json version (for search)
 [testenv:json-{{ doc.type }}]
 deps = {[testenv:docs]deps}
@@ -108,6 +116,7 @@ commands =
 {%- else %}
   mkdir -p {{ doc.type }}/build/json
   cp -av doc/build/json/{{ doc.type }} {{ doc.type }}/build/json
+{%- endif %}
 {%- endif %}
 
 # PDF version

@@ -316,6 +316,7 @@ def process_repositories(args, service):
                     if doc["type"] == "dev":
                         doc["type"] = "dev-guide"
                     doc["pdf_enabled"] = cloud_environment["pdf_enabled"]
+                    doc["visibility"] = cloud_environment["visibility"]
                     context["docs"].append(doc)
 
         context["target_environment"] = args.target_environment

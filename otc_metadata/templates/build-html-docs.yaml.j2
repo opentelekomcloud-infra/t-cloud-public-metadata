@@ -37,6 +37,7 @@ jobs:
           repo: ${{ gitea.repository }}
           pr_number: ${{ gitea.event.pull_request.number }}
           run_id: ${{ gitea.run_id }}
+          ci_platform: gitea
           {%- endraw %}
           {%- elif environment == 'public' %}
           {% raw -%}
@@ -51,5 +52,6 @@ jobs:
           repo: ${{ github.repository }}
           pr_number: ${{ github.event.pull_request.number }}
           run_id: ${{ github.run_id }}
+          ci_platform: github
           {%- endraw %}
           {%- endif %}

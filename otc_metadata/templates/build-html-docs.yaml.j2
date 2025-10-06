@@ -41,7 +41,7 @@ jobs:
           {%- endraw %}
           {%- elif environment == 'public' %}
           {% raw -%}
-          swift_container: "github_action_logs"
+          swift_container: "gh_action_logs"
           otc_swift_username: ${{ secrets.OTC_SWIFT_USERNAME }}
           otc_swift_password: ${{ secrets.OTC_SWIFT_PASSWORD }}
           otc_swift_project_name: ${{ secrets.OTC_SWIFT_PROJECT_NAME }}

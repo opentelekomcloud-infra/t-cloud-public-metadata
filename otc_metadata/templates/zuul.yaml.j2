@@ -2,10 +2,8 @@
 - project:
     merge-mode: squash-merge
     default-branch: main
-    {%- if environment != "public" %}
     templates:
       - {{ template }}
-    {%- endif %}
     vars:
       sphinx_pdf_files:
       {%- for doc in docs %}

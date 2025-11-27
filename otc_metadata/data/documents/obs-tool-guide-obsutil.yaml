@@ -1,0 +1,13 @@
+---
+hc_location: utiltg/obs
+html_location: docs/obs/tool_obsutil
+link: /object-storage-service/tool-guide-obsutil/
+rst_location: doc/tool_obsutil/source
+service_type: obs
+title: Tool Guide (obsutil)
+type: tool-guide-obsutil
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

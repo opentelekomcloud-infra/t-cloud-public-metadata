@@ -2,5 +2,5 @@
 name: swiss
 internal_org: docs-swiss
 public_org: opentelekomcloud-docs-swiss
-region:
+regions:
   - eu-ch2

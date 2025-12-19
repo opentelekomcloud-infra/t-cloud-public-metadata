@@ -2,3 +2,5 @@
 name: eu_de
 internal_org: docs
 public_org: opentelekomcloud-docs
+region:
+  - eu-de

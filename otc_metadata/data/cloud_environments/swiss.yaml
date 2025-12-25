@@ -4,3 +4,7 @@ internal_org: docs-swiss
 public_org: opentelekomcloud-docs-swiss
 regions:
   - eu-ch2
+affected_locations:
+  - "EU-CH2-01 SwissCloud AZ1 (Switzerland/Zollikofen)"
+  - "EU-CH2-02 SwissCloud AZ2 (Switzerland/Bern)"
+  - "EU-CH2-03 SwissCloud AZ3 (Switzerland/Zollikofen)"

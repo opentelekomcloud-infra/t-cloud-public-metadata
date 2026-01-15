@@ -1,0 +1,12 @@
+---
+service_category: application
+service_title: Distributed Message Service (for RabbitMQ)
+service_type: dms_rabbitmq
+service_uri: distributed-message-service-rabbitmq
+teams:
+  - name: docs-paas-rw
+    permission: write
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+is_global: false

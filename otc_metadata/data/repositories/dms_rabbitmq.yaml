@@ -1,0 +1,13 @@
+---
+service_type: dms_rabbitmq
+repositories:
+  - environment: public
+    repo: opentelekomcloud-docs/distributed-message-service-rabbitmq
+    type: github
+    cloud_environments:
+      - eu_de
+  - environment: internal
+    repo: docs/distributed-message-service-rabbitmq
+    type: gitea
+    cloud_environments:
+      - eu_de

@@ -2,12 +2,12 @@
 service_type: waf
 repositories:
   - environment: public
-    repo: opentelekomcloud-docs/web-application-firewall
+    repo: opentelekomcloud-docs/web-application-firewall (classic)
     type: github
     cloud_environments:
       - eu_de
   - environment: internal
-    repo: docs/web-application-firewall
+    repo: docs/web-application-firewall (classic)
     type: gitea
     cloud_environments:
       - eu_de

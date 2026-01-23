@@ -1,7 +1,7 @@
 ---
 hc_location: usermanual/waf
 html_location: docs/waf/umn
-link: /web-application-firewall/umn/
+link: /web-application-firewall-classic/umn/
 rst_location: umn/source
 service_type: waf
 title: User Guide

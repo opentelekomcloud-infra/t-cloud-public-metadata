@@ -2,7 +2,7 @@
 service_category: security-services
 service_title: Web Application Firewall Classic
 service_type: waf
-service_uri: web-application-firewall classic
+service_uri: web-application-firewall
 teams:
   - name: docs-security-services-rw
     permission: write

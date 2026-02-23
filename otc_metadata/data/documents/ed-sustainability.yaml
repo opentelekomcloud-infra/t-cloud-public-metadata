@@ -6,6 +6,6 @@ title: Sustainability
 type: sustainability
 cloud_environments:
   - name: eu_de
-    visibility: hidden
-    pdf_visibility: hidden
+    visibility: public
+    pdf_visibility: public
     pdf_enabled: true

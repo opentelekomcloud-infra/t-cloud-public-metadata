@@ -1,0 +1,11 @@
+---
+link: /enterprise-dashboard/sustainability/
+rst_location: doc/sustainability/source
+service_type: ed
+title: Sustainability
+type: sustainability
+cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true

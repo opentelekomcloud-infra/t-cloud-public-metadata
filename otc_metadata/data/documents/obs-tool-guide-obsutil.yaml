@@ -8,6 +8,6 @@ title: Tool Guide (obsutil)
 type: tool-guide-obsutil
 cloud_environments:
   - name: eu_de
-    visibility: internal
-    pdf_visibility: internal
+    visibility: public
+    pdf_visibility: public
     pdf_enabled: true

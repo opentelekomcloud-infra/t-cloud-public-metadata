@@ -1,8 +1,8 @@
 ---
 service_category: other
-service_title: Enterprise Dashboard
+service_title: Financial Dashboard
 service_type: ed
-service_uri: enterprise-dashboard
+service_uri: financial-dashboard
 teams:
   - name: docs-dashboard-rw
     permission: write

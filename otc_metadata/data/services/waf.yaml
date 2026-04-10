@@ -1,6 +1,6 @@
 ---
 service_category: security-services
-service_title: Web Application Firewall Classic
+service_title: Web Application Firewall (Classic)
 service_type: waf
 service_uri: web-application-firewall
 teams:

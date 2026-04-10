@@ -2,7 +2,7 @@
 service_category: security-services
 service_title: Web Application Firewall
 service_type: wafd
-service_uri: web-application-firewall
+service_uri: web-application-firewall-dedicated
 teams:
   - name: docs-security-services-rw
     permission: write

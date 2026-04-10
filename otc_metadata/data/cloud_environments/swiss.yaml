@@ -1,5 +1,6 @@
 ---
 name: swiss
+table_suffix: _swiss
 internal_org: docs-swiss
 public_org: opentelekomcloud-docs-swiss
 regions:

@@ -4,6 +4,7 @@ service_category: container
 service_title: Application Service Mesh
 service_type: asm
 service_uri: application-service-mesh
+jira_component: ASM
 cloud_environments:
   - name: eu_de
     visibility: public

@@ -3,6 +3,7 @@ service_category: md
 service_title: Resource Formation Service
 service_type: rfs
 service_uri: resource-formation-service
+jira_component: RFS
 teams:
   - name: docs-cms-rw
     permission: write

@@ -3,6 +3,7 @@ service_category: md
 service_title: Config
 service_type: config
 service_uri: config
+jira_component: CONFIG
 teams:
   - name: docs-cms-rw
     permission: write

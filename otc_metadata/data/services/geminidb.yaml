@@ -3,7 +3,7 @@ service_category: database
 service_title: GeminiDB
 service_type: geminidb
 service_uri: geminidb
-jira_component: GEMINIDB, GEMINIDBINFLUX, GEMINIDBDYNAMO
+jira_component: GEMINIDB
 teams:
   - name: docs-database-rw
     permission: write

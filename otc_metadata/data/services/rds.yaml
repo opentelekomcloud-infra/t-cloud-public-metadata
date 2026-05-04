@@ -3,6 +3,7 @@ service_category: database
 service_title: Relational Database Service
 service_type: rds
 service_uri: relational-database-service
+jira_component: RDS
 teams:
   - name: docs-database-rw
     permission: write

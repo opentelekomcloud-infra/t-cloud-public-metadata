@@ -3,6 +3,7 @@ service_category: storage
 service_title: Object Storage Service
 service_type: obs
 service_uri: object-storage-service
+jira_component: OBS
 teams:
   - name: docs-storage-rw
     permission: write

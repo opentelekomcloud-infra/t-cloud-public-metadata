@@ -3,6 +3,7 @@ service_category: storage
 service_title: Cloud Backup and Recovery
 service_type: cbr
 service_uri: cloud-backup-recovery
+jira_component: CBR
 is_global: false
 teams:
   - name: docs-storage-rw

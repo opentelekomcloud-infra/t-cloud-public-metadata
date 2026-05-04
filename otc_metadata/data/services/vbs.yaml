@@ -3,6 +3,7 @@ service_category: storage
 service_title: Volume Backup Service
 service_type: vbs
 service_uri: volume-backup-service
+jira_component: VBS
 teams:
   - name: docs-storage-rw
     permission: write

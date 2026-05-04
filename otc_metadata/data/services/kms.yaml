@@ -3,6 +3,7 @@ service_category: security-services
 service_title: Key Management Service
 service_type: kms
 service_uri: key-management-service
+jira_component: KMS
 teams:
   - name: docs-security-services-rw
     permission: write

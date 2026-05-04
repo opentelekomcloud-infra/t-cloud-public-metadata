@@ -3,6 +3,7 @@ service_category: security-services
 service_title: Database Security Service
 service_type: dbss
 service_uri: database-security-service
+jira_component: DBSS
 teams:
   - name: docs-security-services-rw
     permission: write

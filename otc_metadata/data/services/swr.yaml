@@ -3,6 +3,7 @@ service_category: container
 service_title: Software Repository for Containers
 service_type: swr
 service_uri: software-repository-container
+jira_component: SWR
 teams:
   - name: docs-container-rw
     permission: write

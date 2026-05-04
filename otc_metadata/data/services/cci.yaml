@@ -3,6 +3,7 @@ service_category: container
 service_title: Cloud Container Instance
 service_type: cci
 service_uri: cloud-container-instance
+jira_component: CCI
 teams:
   - name: docs-container-rw
     permission: write

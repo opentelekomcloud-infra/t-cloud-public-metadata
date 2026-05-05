@@ -3,6 +3,7 @@ service_category: md
 service_title: Cloud Eye
 service_type: ces
 service_uri: cloud-eye
+jira_component: CES
 teams:
   - name: docs-cms-rw
     permission: write

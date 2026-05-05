@@ -3,6 +3,7 @@ service_category: container
 service_title: Cloud Container Engine
 service_type: cce
 service_uri: cloud-container-engine
+jira_component: CCE 
 teams:
   - name: docs-container-rw
     permission: write

@@ -3,6 +3,7 @@ service_category: storage
 service_title: Scalable File Service
 service_type: sfs
 service_uri: scalable-file-service
+jira_component: SFS
 teams:
   - name: docs-storage-rw
     permission: write

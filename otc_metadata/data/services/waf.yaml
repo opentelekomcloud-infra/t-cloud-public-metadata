@@ -3,6 +3,7 @@ service_category: security-services
 service_title: Web Application Firewall
 service_type: waf
 service_uri: web-application-firewall
+jira_component: WAF
 teams:
   - name: docs-security-services-rw
     permission: write

@@ -3,6 +3,7 @@ service_category: security-services
 service_title: Identity and Access Management
 service_type: iam
 service_uri: identity-access-management
+jira_component: IAM
 teams:
   - name: docs-security-services-rw
     permission: write

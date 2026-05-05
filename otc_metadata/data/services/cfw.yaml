@@ -3,6 +3,7 @@ service_category: security-services
 service_title: Cloud Firewall
 service_type: cfw
 service_uri: cloud-firewall
+jira_component: CFW
 teams:
   - name: docs-security-services-rw
     permission: write

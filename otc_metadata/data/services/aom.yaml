@@ -4,6 +4,7 @@ service_category: application
 service_title: Application Operations Management
 service_type: aom
 service_uri: application-operations-management
+jira_component: AOM
 cloud_environments:
   - name: eu_de
     visibility: public

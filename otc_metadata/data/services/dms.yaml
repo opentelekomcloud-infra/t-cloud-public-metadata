@@ -3,6 +3,7 @@ service_category: application
 service_title: Distributed Message Service (for Kafka)
 service_type: dms
 service_uri: distributed-message-service
+jira_component: DMSKAFKA
 teams:
   - name: docs-paas-rw
     permission: write

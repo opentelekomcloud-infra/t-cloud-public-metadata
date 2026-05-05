@@ -3,6 +3,7 @@ service_category: md
 service_title: Cloud Trace Service
 service_type: cts
 service_uri: cloud-trace-service
+jira_component: CTS
 teams:
   - name: docs-paas-rw
     permission: write

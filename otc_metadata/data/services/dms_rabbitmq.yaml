@@ -3,6 +3,7 @@ service_category: application
 service_title: Distributed Message Service (for RabbitMQ)
 service_type: dms_rabbitmq
 service_uri: distributed-message-service-rabbitmq
+jira_component: DMSRABBITMQ
 teams:
   - name: docs-paas-rw
     permission: write

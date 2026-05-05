@@ -3,6 +3,7 @@ service_category: application
 service_title: Distributed Message Service (for RocketMQ)
 service_type: dms_rocketmq
 service_uri: distributed-message-service-rocketmq
+jira_component: DMSROCKETMQ
 teams:
   - name: docs-paas-rw
     permission: write

@@ -4,6 +4,7 @@ service_category: application
 service_title: Application Performance Management
 service_type: apm
 service_uri: application-performance-management
+jira_component: APM
 cloud_environments:
   - name: eu_de
     visibility: public

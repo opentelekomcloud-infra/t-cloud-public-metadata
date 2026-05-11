@@ -3,6 +3,7 @@ service_category: storage
 service_title: Elastic Volume Service
 service_type: evs
 service_uri: elastic-volume-service
+jira_component: EVS
 teams:
   - name: docs-storage-rw
     permission: write

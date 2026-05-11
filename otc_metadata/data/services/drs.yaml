@@ -3,6 +3,7 @@ service_category: database
 service_title: Data Replication Service
 service_type: drs
 service_uri: data-replication-service
+jira_component: DRS
 teams:
   - name: docs-database-rw
     permission: write

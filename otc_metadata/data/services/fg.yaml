@@ -3,6 +3,7 @@ service_category: compute
 service_title: FunctionGraph
 service_type: fg
 service_uri: function-graph
+jira_component: FG
 teams:
   - name: docs-paas-rw
     permission: write

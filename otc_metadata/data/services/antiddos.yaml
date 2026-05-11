@@ -4,6 +4,7 @@ service_category: security-services
 service_title: Anti-DDoS
 service_type: antiddos
 service_uri: anti-ddos
+jira_component: ANTIDDOS
 cloud_environments:
   - name: eu_de
     visibility: public

@@ -3,6 +3,7 @@ service_category: security-services
 service_title: Host Security Service
 service_type: hss
 service_uri: host-security-service
+jira_component: HSS
 teams:
   - name: docs-security-services-rw
     permission: write

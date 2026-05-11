@@ -3,6 +3,7 @@ service_category: database
 service_title: Data Admin Service
 service_type: das
 service_uri: data-admin-service
+jira_component: DAS
 teams:
   - name: docs-database-rw
     permission: write

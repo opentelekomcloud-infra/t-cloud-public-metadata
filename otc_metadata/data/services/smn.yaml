@@ -3,6 +3,7 @@ service_category: application
 service_title: Simple Message Notification
 service_type: smn
 service_uri: simple-message-notification
+jira_component: SMN
 teams:
   - name: docs-cms-rw
     permission: write

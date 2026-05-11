@@ -1,7 +1,7 @@
 ---
 hc_location: api/waf
 html_location: docs/waf/api-ref
-link: /web-application-firewall (classic)/api-ref/
+link: /web-application-firewall(classic)/api-ref/
 rst_location: api-ref/source
 service_type: waf
 title: API Reference

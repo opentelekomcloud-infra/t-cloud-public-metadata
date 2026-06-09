@@ -1,0 +1,18 @@
+---
+hc_location: api/sd
+html_location: docs/sd/api-ref
+link: /status-dashboard/api-ref/
+rst_location: api-ref/source
+service_type: sd
+title: API Reference
+type: api-ref
+disable_import: true
+cloud_environments:
+  - name: eu_de
+    visibility: internal
+    pdf_visibility: internal
+    pdf_enabled: true
+  - name: swiss
+    visibility: internal
+    pdf_visibility: internal
+    pdf_enabled: true

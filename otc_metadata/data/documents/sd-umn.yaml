@@ -8,6 +8,10 @@ title: User Guide
 type: umn
 disable_import: true
 cloud_environments:
+  - name: eu_de
+    visibility: public
+    pdf_visibility: public
+    pdf_enabled: true
   - name: swiss
     visibility: public
     pdf_visibility: public

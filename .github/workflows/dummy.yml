@@ -1,0 +1,22 @@
+name: Dummy Workflow
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  dummy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print hello
+        run: |
+          echo "Hello from GitHub Actions!"
+          echo "Repository: ${{ github.repository }}"
+          echo "Branch: ${{ github.ref_name }}"
+
+      - name: Dummy success
+        run: exit 0
